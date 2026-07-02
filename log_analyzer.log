@@ -1,0 +1,37 @@
+2026-07-02 15:02:26 | INFO     | log_analyzer.analyzer | Processed sample_logs\application.log: 2017 lines (2000 parsed, 17 unparsed)
+2026-07-02 15:02:26 | INFO     | log_analyzer.analyzer | Processed sample_logs\worker.log: 809 lines (800 parsed, 9 unparsed)
+2026-07-02 15:02:26 | INFO     | log_analyzer.analyzer | Processed sample_logs\service_events.jsonl: 1500 lines (1500 parsed, 0 unparsed)
+2026-07-02 15:02:26 | INFO     | log_analyzer.analyzer | Processed sample_logs\access.log: 3000 lines (3000 parsed, 0 unparsed)
+2026-07-02 15:02:26 | INFO     | log_analyzer.analyzer | Analysis complete: 4 files, 7326 lines, 0.4056s
+2026-07-02 15:02:26 | INFO     | log_analyzer.exporter | CSV report written to reports\report.csv
+2026-07-02 15:02:26 | INFO     | log_analyzer.exporter | JSON report written to reports\summary.json
+2026-07-02 15:20:41 | INFO     | log_analyzer.analyzer | Processed sample_logs\application.log: 2017 lines (2000 parsed, 17 unparsed)
+2026-07-02 15:20:41 | INFO     | log_analyzer.analyzer | Processed sample_logs\service_events.jsonl: 1500 lines (1500 parsed, 0 unparsed)
+2026-07-02 15:20:41 | INFO     | log_analyzer.analyzer | Processed sample_logs\worker.log: 809 lines (800 parsed, 9 unparsed)
+2026-07-02 15:20:42 | INFO     | log_analyzer.analyzer | Processed sample_logs\access.log: 3000 lines (3000 parsed, 0 unparsed)
+2026-07-02 15:20:42 | INFO     | log_analyzer.analyzer | Analysis complete: 4 files, 7326 lines, 0.5873s
+2026-07-02 15:20:42 | INFO     | log_analyzer.exporter | CSV report written to reports\report.csv
+2026-07-02 15:20:42 | INFO     | log_analyzer.exporter | JSON report written to reports\summary.json
+2026-07-02 15:26:56 | ERROR    | log_analyzer | Analysis failed: Log directory does not exist: logs
+2026-07-02 15:27:31 | ERROR    | log_analyzer | Analysis failed: Log directory does not exist: logs
+2026-07-02 15:27:40 | INFO     | log_analyzer.analyzer | Processed sample_logs\worker.log: 809 lines (800 parsed, 9 unparsed)
+2026-07-02 15:27:40 | INFO     | log_analyzer.analyzer | Processed sample_logs\application.log: 2017 lines (2000 parsed, 17 unparsed)
+2026-07-02 15:27:40 | INFO     | log_analyzer.analyzer | Processed sample_logs\service_events.jsonl: 1500 lines (1500 parsed, 0 unparsed)
+2026-07-02 15:27:40 | INFO     | log_analyzer.analyzer | Processed sample_logs\access.log: 3000 lines (3000 parsed, 0 unparsed)
+2026-07-02 15:27:40 | INFO     | log_analyzer.analyzer | Analysis complete: 4 files, 7326 lines, 0.3862s
+2026-07-02 15:27:40 | INFO     | log_analyzer.exporter | CSV report written to reports\report.csv
+2026-07-02 15:27:40 | INFO     | log_analyzer.exporter | JSON report written to reports\summary.json
+2026-07-02 15:28:09 | INFO     | log_analyzer.analyzer | Processed sample_logs\worker.log: 809 lines (800 parsed, 9 unparsed)
+2026-07-02 15:28:09 | INFO     | log_analyzer.analyzer | Processed sample_logs\application.log: 2017 lines (2000 parsed, 17 unparsed)
+2026-07-02 15:28:09 | INFO     | log_analyzer.analyzer | Processed sample_logs\service_events.jsonl: 1500 lines (1500 parsed, 0 unparsed)
+2026-07-02 15:28:09 | INFO     | log_analyzer.analyzer | Processed sample_logs\access.log: 3000 lines (3000 parsed, 0 unparsed)
+2026-07-02 15:28:10 | INFO     | log_analyzer.analyzer | Analysis complete: 4 files, 7326 lines, 0.3195s
+2026-07-02 15:28:10 | INFO     | log_analyzer.exporter | CSV report written to reports\report.csv
+2026-07-02 15:28:10 | INFO     | log_analyzer.exporter | JSON report written to reports\summary.json
+2026-07-02 15:28:42 | INFO     | log_analyzer.analyzer | Processed sample_logs\application.log: 2017 lines (2000 parsed, 17 unparsed)
+2026-07-02 15:28:42 | INFO     | log_analyzer.analyzer | Processed sample_logs\service_events.jsonl: 1500 lines (1500 parsed, 0 unparsed)
+2026-07-02 15:28:42 | INFO     | log_analyzer.analyzer | Processed sample_logs\worker.log: 809 lines (800 parsed, 9 unparsed)
+2026-07-02 15:28:42 | INFO     | log_analyzer.analyzer | Processed sample_logs\access.log: 3000 lines (3000 parsed, 0 unparsed)
+2026-07-02 15:28:42 | INFO     | log_analyzer.analyzer | Analysis complete: 4 files, 7326 lines, 0.3279s
+2026-07-02 15:28:42 | INFO     | log_analyzer.exporter | CSV report written to reports\report.csv
+2026-07-02 15:28:42 | INFO     | log_analyzer.exporter | JSON report written to reports\summary.json

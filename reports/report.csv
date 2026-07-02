@@ -1,0 +1,86 @@
+section,key,value
+summary,total_lines,7326
+summary,parsed_lines,7300
+summary,unparsed_lines,26
+summary,processing_seconds,0.3279
+summary,files_processed,4
+level_count,ERROR,1072
+level_count,INFO,5106
+level_count,WARNING,1122
+top_error,#1: Database connection timeout after 30000ms,82
+top_error,#2: Failed to authenticate user: invalid token,77
+top_error,#3: Payment gateway returned status 503,75
+top_error,#4: NullPointerException in OrderService.process(),73
+top_error,#5: Unable to write to disk: no space left on device,64
+top_error,#6: DELETE /api/users -> 503,26
+top_error,#7: GET /api/health -> 500,24
+top_error,#8: PUT /api/products/42 -> 500,23
+top_error,#9: DELETE /api/products/42 -> 503,22
+top_error,#10: DELETE /api/products/42 -> 500,21
+requests_per_minute,2026-06-30 08:00,70
+requests_per_minute,2026-06-30 08:01,61
+requests_per_minute,2026-06-30 08:02,66
+requests_per_minute,2026-06-30 08:03,64
+requests_per_minute,2026-06-30 08:04,68
+requests_per_minute,2026-06-30 08:05,74
+requests_per_minute,2026-06-30 08:06,75
+requests_per_minute,2026-06-30 08:07,66
+requests_per_minute,2026-06-30 08:08,69
+requests_per_minute,2026-06-30 08:09,67
+requests_per_minute,2026-06-30 08:10,71
+requests_per_minute,2026-06-30 08:11,63
+requests_per_minute,2026-06-30 08:12,68
+requests_per_minute,2026-06-30 08:13,65
+requests_per_minute,2026-06-30 08:14,67
+requests_per_minute,2026-06-30 08:15,74
+requests_per_minute,2026-06-30 08:16,60
+requests_per_minute,2026-06-30 08:17,77
+requests_per_minute,2026-06-30 08:18,66
+requests_per_minute,2026-06-30 08:19,63
+requests_per_minute,2026-06-30 08:20,73
+requests_per_minute,2026-06-30 08:21,69
+requests_per_minute,2026-06-30 08:22,68
+requests_per_minute,2026-06-30 08:23,57
+requests_per_minute,2026-06-30 08:24,71
+requests_per_minute,2026-06-30 08:25,68
+requests_per_minute,2026-06-30 08:26,67
+requests_per_minute,2026-06-30 08:27,75
+requests_per_minute,2026-06-30 08:28,70
+requests_per_minute,2026-06-30 08:29,71
+requests_per_minute,2026-06-30 08:30,70
+requests_per_minute,2026-06-30 08:31,60
+requests_per_minute,2026-06-30 08:32,71
+requests_per_minute,2026-06-30 08:33,71
+requests_per_minute,2026-06-30 08:34,66
+requests_per_minute,2026-06-30 08:35,72
+requests_per_minute,2026-06-30 08:36,73
+requests_per_minute,2026-06-30 08:37,59
+requests_per_minute,2026-06-30 08:38,50
+requests_per_minute,2026-06-30 08:39,49
+requests_per_minute,2026-06-30 08:40,46
+requests_per_minute,2026-06-30 08:41,52
+requests_per_minute,2026-06-30 08:42,44
+requests_per_minute,2026-06-30 08:43,50
+requests_per_minute,2026-06-30 08:44,51
+requests_per_minute,2026-06-30 08:45,56
+requests_per_minute,2026-06-30 08:46,52
+requests_per_minute,2026-06-30 08:47,48
+requests_per_minute,2026-06-30 08:48,41
+requests_per_minute,2026-06-30 08:49,52
+requests_per_minute,2026-06-30 08:50,47
+requests_per_minute,2026-06-30 08:51,43
+requests_per_minute,2026-06-30 08:52,46
+requests_per_minute,2026-06-30 08:53,49
+requests_per_minute,2026-06-30 08:54,47
+requests_per_minute,2026-06-30 08:55,46
+requests_per_minute,2026-06-30 08:56,47
+requests_per_minute,2026-06-30 08:57,43
+requests_per_minute,2026-06-30 08:58,49
+requests_per_minute,2026-06-30 08:59,45
+requests_per_minute,2026-06-30 09:00,54
+requests_per_minute,2026-06-30 09:01,45
+execution_time_stats,count,5058
+execution_time_stats,mean_ms,505.484
+execution_time_stats,stdev_ms,324.06
+execution_time_stats,min_ms,1.81
+execution_time_stats,max_ms,1199.0

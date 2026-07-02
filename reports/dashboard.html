@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Log Analyzer — Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#14171a;
+    --panel:#1b1f23;
+    --panel-2:#20252a;
+    --line:#2c3339;
+    --amber:#ffb300;
+    --amber-dim:#8a6200;
+    --text:#e7e9ea;
+    --text-dim:#8b939a;
+    --error:#ff6b5e;
+    --warn:#ffb300;
+    --info:#4fd1c5;
+    --mono:'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;
+    --sans:'Inter', system-ui, -apple-system, sans-serif;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:var(--sans);}
+  body{
+    background-image:
+      repeating-linear-gradient(0deg, rgba(255,255,255,0.015) 0px, rgba(255,255,255,0.015) 1px, transparent 1px, transparent 3px);
+    min-height:100vh;
+  }
+  .wrap{max-width:1180px;margin:0 auto;padding:36px 28px 80px;}
+
+  /* header */
+  .term-header{
+    border:1px solid var(--line);
+    background:linear-gradient(180deg, var(--panel), var(--bg));
+    border-radius:10px;
+    padding:22px 26px;
+    margin-bottom:28px;
+    position:relative;
+    overflow:hidden;
+  }
+  .term-header::before{
+    content:"";
+    position:absolute; top:0; left:0; right:0; height:2px;
+    background:linear-gradient(90deg, transparent, var(--amber), transparent);
+  }
+  .term-dots{display:flex; gap:6px; margin-bottom:14px;}
+  .term-dots span{width:9px;height:9px;border-radius:50%;background:var(--line);}
+  .eyebrow{
+    font-family:var(--mono); font-size:12px; letter-spacing:.14em; color:var(--amber);
+    text-transform:uppercase; margin:0 0 6px;
+  }
+  h1{
+    font-size:26px; margin:0 0 10px; font-weight:800; letter-spacing:-0.01em;
+  }
+  .meta-row{
+    display:flex; flex-wrap:wrap; gap:18px; font-family:var(--mono); font-size:12.5px; color:var(--text-dim);
+  }
+  .meta-row b{color:var(--text); font-weight:600;}
+
+  /* stat strip */
+  .stats{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:28px;
+  }
+  .stat-card{
+    background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px 18px;
+  }
+  .stat-label{font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--text-dim); margin-bottom:8px;}
+  .stat-value{font-family:var(--mono); font-size:26px; font-weight:600; color:var(--text);}
+  .stat-value.amber{color:var(--amber);}
+  .stat-value.error{color:var(--error);}
+
+  /* panels */
+  .grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:20px; margin-bottom:20px;}
+  @media (max-width:900px){ .grid{grid-template-columns:1fr;} .stats{grid-template-columns:repeat(2,1fr);} }
+
+  .panel{
+    background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:20px 22px;
+  }
+  .panel h2{
+    font-family:var(--mono); font-size:13px; letter-spacing:.1em; text-transform:uppercase;
+    color:var(--text-dim); margin:0 0 18px; display:flex; align-items:center; gap:8px;
+  }
+  .panel h2::before{content:"▸"; color:var(--amber);}
+
+  /* level bars */
+  .level-row{display:flex; align-items:center; gap:12px; margin-bottom:14px;}
+  .level-row:last-child{margin-bottom:0;}
+  .level-tag{
+    font-family:var(--mono); font-size:11.5px; font-weight:600; width:74px; flex-shrink:0;
+    letter-spacing:.04em;
+  }
+  .level-tag.ERROR{color:var(--error);}
+  .level-tag.WARNING{color:var(--warn);}
+  .level-tag.INFO{color:var(--info);}
+  .bar-track{flex:1; background:var(--panel-2); border-radius:4px; height:10px; overflow:hidden;}
+  .bar-fill{height:100%; border-radius:4px;}
+  .bar-fill.ERROR{background:var(--error);}
+  .bar-fill.WARNING{background:var(--warn);}
+  .bar-fill.INFO{background:var(--info);}
+  .level-count{font-family:var(--mono); font-size:12.5px; color:var(--text-dim); width:56px; text-align:right;}
+
+  /* exec stats */
+  .exec-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+  .exec-item{background:var(--panel-2); border:1px solid var(--line); border-radius:8px; padding:12px 14px;}
+  .exec-item .k{font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--text-dim); margin-bottom:5px;}
+  .exec-item .v{font-family:var(--mono); font-size:19px; font-weight:600;}
+
+  /* top errors */
+  .err-row{
+    display:flex; align-items:center; gap:12px; padding:9px 0; border-bottom:1px solid var(--line);
+  }
+  .err-row:last-child{border-bottom:none;}
+  .err-rank{font-family:var(--mono); color:var(--amber-dim); font-size:12px; width:20px; flex-shrink:0;}
+  .err-msg{flex:1; font-size:13px; color:var(--text); overflow:hidden; text-overflow:ellipsis; white-space:nowrap;}
+  .err-count{font-family:var(--mono); font-size:12px; color:var(--error); background:rgba(255,107,94,0.12); padding:2px 8px; border-radius:20px; flex-shrink:0;}
+
+  /* rpm chart */
+  .rpm-svg{width:100%; height:180px; display:block;}
+  .rpm-caption{font-family:var(--mono); font-size:11px; color:var(--text-dim); margin-top:10px; text-align:center;}
+
+  footer{
+    text-align:center; font-family:var(--mono); font-size:11px; color:var(--text-dim);
+    margin-top:36px; letter-spacing:.04em;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="term-header">
+    <div class="term-dots"><span></span><span></span><span></span></div>
+    <p class="eyebrow">log_analyzer &middot; summary.json</p>
+    <h1>Log File Analysis — Dashboard</h1>
+    <div class="meta-row">
+      <span>Generated: <b id="generatedAt"></b></span>
+      <span>Files: <b id="fileCount"></b></span>
+      <span>Processing time: <b id="procTime"></b></span>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-label">Total Lines</div>
+      <div class="stat-value" id="totalLines">—</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Parsed Lines</div>
+      <div class="stat-value amber" id="parsedLines">—</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Unparsed Lines</div>
+      <div class="stat-value error" id="unparsedLines">—</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Error Rate</div>
+      <div class="stat-value" id="errorRate">—</div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+      <h2>Level Counts</h2>
+      <div id="levelBars"></div>
+    </div>
+    <div class="panel">
+      <h2>Execution Time (ms)</h2>
+      <div class="exec-grid" id="execGrid"></div>
+    </div>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+      <h2>Top 10 Errors</h2>
+      <div id="errList"></div>
+    </div>
+    <div class="panel">
+      <h2>Requests / Minute</h2>
+      <svg class="rpm-svg" id="rpmChart" viewBox="0 0 560 180" preserveAspectRatio="none"></svg>
+      <div class="rpm-caption" id="rpmCaption"></div>
+    </div>
+  </div>
+
+  <footer>rendered locally in your browser &middot; no server, no external data calls</footer>
+</div>
+
+<script>
+// ---- Data embedded directly from reports/summary.json ----
+const DATA = {
+  "generated_at": "2026-07-02T09:11:08.138673+00:00",
+  "summary": {
+    "total_lines": 7326,
+    "parsed_lines": 7300,
+    "unparsed_lines": 26,
+    "processing_seconds": 0.1509,
+    "files_processed": [
+      "sample_logs/access.log",
+      "sample_logs/application.log",
+      "sample_logs/service_events.jsonl",
+      "sample_logs/worker.log"
+    ]
+  },
+  "level_counts": {"INFO": 5106, "WARNING": 1122, "ERROR": 1072},
+  "top_errors": [
+    {"rank":1,"message":"Database connection timeout after 30000ms","count":82},
+    {"rank":2,"message":"Failed to authenticate user: invalid token","count":77},
+    {"rank":3,"message":"Payment gateway returned status 503","count":75},
+    {"rank":4,"message":"NullPointerException in OrderService.process()","count":73},
+    {"rank":5,"message":"Unable to write to disk: no space left on device","count":64},
+    {"rank":6,"message":"DELETE /api/users -> 503","count":26},
+    {"rank":7,"message":"GET /api/health -> 500","count":24},
+    {"rank":8,"message":"PUT /api/products/42 -> 500","count":23},
+    {"rank":9,"message":"DELETE /api/products/42 -> 503","count":22},
+    {"rank":10,"message":"DELETE /api/products/42 -> 500","count":21}
+  ],
+  "requests_per_minute": {"2026-06-30 08:00":70,"2026-06-30 08:01":61,"2026-06-30 08:02":66,"2026-06-30 08:03":64,"2026-06-30 08:04":68,"2026-06-30 08:05":74,"2026-06-30 08:06":75,"2026-06-30 08:07":66,"2026-06-30 08:08":69,"2026-06-30 08:09":67,"2026-06-30 08:10":71,"2026-06-30 08:11":63,"2026-06-30 08:12":68,"2026-06-30 08:13":65,"2026-06-30 08:14":67,"2026-06-30 08:15":74,"2026-06-30 08:16":60,"2026-06-30 08:17":77,"2026-06-30 08:18":66,"2026-06-30 08:19":63,"2026-06-30 08:20":73,"2026-06-30 08:21":69,"2026-06-30 08:22":68,"2026-06-30 08:23":57,"2026-06-30 08:24":71,"2026-06-30 08:25":68,"2026-06-30 08:26":67,"2026-06-30 08:27":75,"2026-06-30 08:28":70,"2026-06-30 08:29":71,"2026-06-30 08:30":70,"2026-06-30 08:31":60,"2026-06-30 08:32":71,"2026-06-30 08:33":71,"2026-06-30 08:34":66,"2026-06-30 08:35":72,"2026-06-30 08:36":73,"2026-06-30 08:37":59,"2026-06-30 08:38":50,"2026-06-30 08:39":49,"2026-06-30 08:40":46,"2026-06-30 08:41":52,"2026-06-30 08:42":44,"2026-06-30 08:43":50,"2026-06-30 08:44":51,"2026-06-30 08:45":56,"2026-06-30 08:46":52,"2026-06-30 08:47":48,"2026-06-30 08:48":41,"2026-06-30 08:49":52,"2026-06-30 08:50":47,"2026-06-30 08:51":43,"2026-06-30 08:52":46,"2026-06-30 08:53":49,"2026-06-30 08:54":47,"2026-06-30 08:55":46,"2026-06-30 08:56":47,"2026-06-30 08:57":43,"2026-06-30 08:58":49,"2026-06-30 08:59":45,"2026-06-30 09:00":54,"2026-06-30 09:01":45},
+  "execution_time_stats": {"count":5058,"mean_ms":505.484,"stdev_ms":324.06,"min_ms":1.81,"max_ms":1199.0}
+};
+
+function fmt(n){ return n.toLocaleString('en-US'); }
+
+// header / stats
+document.getElementById('generatedAt').textContent = new Date(DATA.generated_at).toLocaleString();
+document.getElementById('fileCount').textContent = DATA.summary.files_processed.length;
+document.getElementById('procTime').textContent = DATA.summary.processing_seconds + 's';
+document.getElementById('totalLines').textContent = fmt(DATA.summary.total_lines);
+document.getElementById('parsedLines').textContent = fmt(DATA.summary.parsed_lines);
+document.getElementById('unparsedLines').textContent = fmt(DATA.summary.unparsed_lines);
+const errorRate = ((DATA.level_counts.ERROR || 0) / DATA.summary.parsed_lines * 100).toFixed(1);
+document.getElementById('errorRate').textContent = errorRate + '%';
+
+// level bars
+const levelOrder = ['ERROR','WARNING','INFO'];
+const maxLevel = Math.max(...Object.values(DATA.level_counts));
+const levelBars = document.getElementById('levelBars');
+levelOrder.forEach(lvl => {
+  const count = DATA.level_counts[lvl] || 0;
+  const pct = maxLevel ? (count / maxLevel * 100) : 0;
+  const row = document.createElement('div');
+  row.className = 'level-row';
+  row.innerHTML = `
+    <div class="level-tag ${lvl}">${lvl}</div>
+    <div class="bar-track"><div class="bar-fill ${lvl}" style="width:${pct}%"></div></div>
+    <div class="level-count">${fmt(count)}</div>`;
+  levelBars.appendChild(row);
+});
+
+// exec stats
+const execGrid = document.getElementById('execGrid');
+const execItems = [
+  ['Samples', fmt(DATA.execution_time_stats.count)],
+  ['Mean', DATA.execution_time_stats.mean_ms],
+  ['Std Dev', DATA.execution_time_stats.stdev_ms],
+  ['Min', DATA.execution_time_stats.min_ms],
+  ['Max', DATA.execution_time_stats.max_ms],
+];
+execItems.forEach(([k,v]) => {
+  const el = document.createElement('div');
+  el.className = 'exec-item';
+  el.innerHTML = `<div class="k">${k}</div><div class="v">${v}</div>`;
+  execGrid.appendChild(el);
+});
+
+// top errors
+const errList = document.getElementById('errList');
+DATA.top_errors.forEach(e => {
+  const row = document.createElement('div');
+  row.className = 'err-row';
+  row.innerHTML = `
+    <div class="err-rank">${String(e.rank).padStart(2,'0')}</div>
+    <div class="err-msg" title="${e.message}">${e.message}</div>
+    <div class="err-count">${e.count}×</div>`;
+  errList.appendChild(row);
+});
+
+// requests per minute chart (simple SVG line + bars)
+const rpm = DATA.requests_per_minute;
+const keys = Object.keys(rpm);
+const vals = Object.values(rpm);
+const maxV = Math.max(...vals);
+const svg = document.getElementById('rpmChart');
+const W = 560, H = 180, padL = 30, padB = 20, padT = 10;
+const chartW = W - padL - 10, chartH = H - padB - padT;
+const stepX = chartW / (keys.length - 1);
+
+let bars = '';
+keys.forEach((k,i) => {
+  const x = padL + i * stepX;
+  const barH = (vals[i] / maxV) * chartH;
+  bars += `<rect x="${x-1.5}" y="${padT + chartH - barH}" width="3" height="${barH}" fill="#ffb300" opacity="0.35" />`;
+});
+
+let points = keys.map((k,i) => {
+  const x = padL + i * stepX;
+  const y = padT + chartH - (vals[i] / maxV) * chartH;
+  return `${x},${y}`;
+}).join(' ');
+
+svg.innerHTML = `
+  <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${padT+chartH}" stroke="#2c3339" stroke-width="1"/>
+  <line x1="${padL}" y1="${padT+chartH}" x2="${W-10}" y2="${padT+chartH}" stroke="#2c3339" stroke-width="1"/>
+  <text x="4" y="${padT+4}" fill="#8b939a" font-size="9" font-family="IBM Plex Mono, monospace">${maxV}</text>
+  <text x="4" y="${padT+chartH}" fill="#8b939a" font-size="9" font-family="IBM Plex Mono, monospace">0</text>
+  ${bars}
+  <polyline points="${points}" fill="none" stroke="#ffb300" stroke-width="1.75" />
+`;
+document.getElementById('rpmCaption').textContent =
+  `${keys[0]} → ${keys[keys.length-1]}  ·  peak ${maxV} req/min`;
+</script>
+</body>
+</html>

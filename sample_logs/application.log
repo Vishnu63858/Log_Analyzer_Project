@@ -1,0 +1,2017 @@
+2026-06-30 08:00:02,669 - WARNING - order.service - Retry attempt 2/3 for external service call
+2026-06-30 08:00:05,735 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:00:05,907 - WARNING - cache.manager - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:00:08,255 - WARNING - order.service - Slow query detected: 1450ms
+2026-06-30 08:00:09,444 - INFO - payment.gateway - User login successful
+2026-06-30 08:00:10,130 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 52ms
+2026-06-30 08:00:13,651 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 378ms
+2026-06-30 08:00:17,478 - INFO - order.service - Scheduled job 'cleanup' completed in 300ms
+2026-06-30 08:00:17,715 - INFO - order.service - Scheduled job 'cleanup' completed in 442ms
+2026-06-30 08:00:19,321 - INFO - db.pool - Scheduled job 'cleanup' completed in 194ms
+2026-06-30 08:00:20,464 - INFO - order.service - User login successful
+2026-06-30 08:00:22,068 - INFO - auth.service - Order #6313 created successfully
+2026-06-30 08:00:22,249 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:00:24,622 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 340ms
+2026-06-30 08:00:28,417 - INFO - order.service - Order #5339 created successfully
+2026-06-30 08:00:30,674 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:00:31,290 - INFO - auth.service - User login successful
+2026-06-30 08:00:31,995 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:00:33,962 - INFO - cache.manager - User login successful
+2026-06-30 08:00:37,160 - INFO - order.service - User login successful
+2026-06-30 08:00:41,116 - INFO - order.service - Scheduled job 'cleanup' completed in 395ms
+2026-06-30 08:00:41,601 - INFO - order.service - Scheduled job 'cleanup' completed in 316ms
+2026-06-30 08:00:44,774 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:00:44,903 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:00:45,939 - INFO - payment.gateway - User login successful
+2026-06-30 08:00:49,104 - INFO - payment.gateway - Order #3103 created successfully
+2026-06-30 08:00:49,830 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:00:52,705 - INFO - db.pool - Scheduled job 'cleanup' completed in 348ms
+2026-06-30 08:00:54,874 - INFO - db.pool - Order #4681 created successfully
+2026-06-30 08:00:57,192 - INFO - auth.service - Order #1117 created successfully
+2026-06-30 08:01:00,950 - ERROR - auth.service - NullPointerException in OrderService.process()
+2026-06-30 08:01:02,140 - INFO - cache.manager - Order #9834 created successfully
+2026-06-30 08:01:03,185 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:01:04,686 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:01:07,718 - INFO - order.service - User login successful
+2026-06-30 08:01:08,342 - INFO - auth.service - Scheduled job 'cleanup' completed in 132ms
+2026-06-30 08:01:11,920 - INFO - cache.manager - User login successful
+2026-06-30 08:01:12,352 - INFO - payment.gateway - Order #3724 created successfully
+2026-06-30 08:01:15,943 - INFO - auth.service - User login successful
+2026-06-30 08:01:17,079 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:01:19,122 - WARNING - order.service - Retry attempt 2/3 for external service call
+2026-06-30 08:01:21,544 - INFO - auth.service - User login successful
+2026-06-30 08:01:23,653 - INFO - cache.manager - Order #1931 created successfully
+2026-06-30 08:01:24,464 - ERROR - order.service - Database connection timeout after 30000ms
+2026-06-30 08:01:28,370 - INFO - auth.service - Order #1651 created successfully
+2026-06-30 08:01:30,810 - INFO - db.pool - Scheduled job 'cleanup' completed in 109ms
+2026-06-30 08:01:32,481 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:01:35,610 - INFO - cache.manager - User login successful
+2026-06-30 08:01:35,960 - INFO - db.pool - Scheduled job 'cleanup' completed in 482ms
+2026-06-30 08:01:39,611 - INFO - cache.manager - Scheduled job 'cleanup' completed in 229ms
+2026-06-30 08:01:42,166 - INFO - auth.service - User login successful
+2026-06-30 08:01:42,766 - INFO - db.pool - User login successful
+2026-06-30 08:01:45,755 - INFO - db.pool - Scheduled job 'cleanup' completed in 255ms
+2026-06-30 08:01:49,270 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:01:50,686 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 384ms
+2026-06-30 08:01:52,487 - INFO - order.service - User login successful
+2026-06-30 08:01:55,955 - INFO - auth.service - Order #8041 created successfully
+2026-06-30 08:01:59,687 - INFO - order.service - User login successful
+2026-06-30 08:02:01,185 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:02:04,511 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:02:06,247 - INFO - auth.service - Order #5371 created successfully
+2026-06-30 08:02:06,455 - INFO - payment.gateway - Order #4269 created successfully
+2026-06-30 08:02:09,865 - INFO - order.service - Order #4652 created successfully
+2026-06-30 08:02:11,056 - INFO - cache.manager - Scheduled job 'cleanup' completed in 333ms
+2026-06-30 08:02:14,561 - INFO - db.pool - User login successful
+2026-06-30 08:02:18,553 - INFO - payment.gateway - User login successful
+2026-06-30 08:02:21,824 - INFO - cache.manager - User login successful
+2026-06-30 08:02:22,055 - INFO - cache.manager - User login successful
+2026-06-30 08:02:25,956 - INFO - auth.service - Order #6967 created successfully
+2026-06-30 08:02:29,777 - INFO - db.pool - Scheduled job 'cleanup' completed in 373ms
+2026-06-30 08:02:32,558 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:02:35,331 - INFO - cache.manager - Order #5930 created successfully
+2026-06-30 08:02:36,625 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:02:37,550 - INFO - cache.manager - Order #2389 created successfully
+2026-06-30 08:02:40,136 - INFO - order.service - Order #6085 created successfully
+2026-06-30 08:02:40,375 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:02:42,782 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:02:43,436 - INFO - payment.gateway - User login successful
+2026-06-30 08:02:46,779 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:02:47,326 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:02:50,469 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:02:52,463 - INFO - cache.manager - Order #5543 created successfully
+2026-06-30 08:02:53,492 - INFO - db.pool - User login successful
+2026-06-30 08:02:57,199 - INFO - payment.gateway - Order #3471 created successfully
+2026-06-30 08:03:00,142 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:00,447 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:00,577 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:02,224 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:05,951 - INFO - payment.gateway - Order #5471 created successfully
+2026-06-30 08:03:07,377 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:09,975 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:11,916 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:03:13,828 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:14,213 - INFO - auth.service - User login successful
+2026-06-30 08:03:16,932 - ERROR - order.service - Database connection timeout after 30000ms
+2026-06-30 08:03:17,065 - INFO - auth.service - Order #3068 created successfully
+2026-06-30 08:03:18,007 - INFO - cache.manager - Scheduled job 'cleanup' completed in 90ms
+2026-06-30 08:03:21,120 - INFO - cache.manager - Order #6096 created successfully
+2026-06-30 08:03:22,447 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:25,325 - INFO - db.pool - Order #2669 created successfully
+2026-06-30 08:03:27,834 - INFO - payment.gateway - User login successful
+2026-06-30 08:03:28,166 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 439ms
+2026-06-30 08:03:28,648 - INFO - order.service - Scheduled job 'cleanup' completed in 367ms
+2026-06-30 08:03:31,703 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 401ms
+2026-06-30 08:03:35,135 - INFO - order.service - Scheduled job 'cleanup' completed in 441ms
+2026-06-30 08:03:35,539 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:38,325 - INFO - db.pool - User login successful
+2026-06-30 08:03:39,243 - INFO - cache.manager - Scheduled job 'cleanup' completed in 148ms
+2026-06-30 08:03:40,424 - INFO - payment.gateway - Order #2402 created successfully
+2026-06-30 08:03:43,579 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:44,536 - INFO - cache.manager - Order #6016 created successfully
+2026-06-30 08:03:46,853 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:47,932 - INFO - cache.manager - Order #6169 created successfully
+2026-06-30 08:03:50,808 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:03:53,272 - INFO - order.service - Scheduled job 'cleanup' completed in 431ms
+2026-06-30 08:03:54,800 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:03:55,036 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 331ms
+2026-06-30 08:03:55,136 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:55,396 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:55,749 - INFO - cache.manager - User login successful
+2026-06-30 08:03:56,147 - INFO - cache.manager - User login successful
+2026-06-30 08:03:57,121 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:03:59,581 - INFO - auth.service - Scheduled job 'cleanup' completed in 317ms
+2026-06-30 08:04:00,482 - INFO - order.service - Scheduled job 'cleanup' completed in 85ms
+2026-06-30 08:04:00,839 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:04:02,813 - INFO - db.pool - Order #5720 created successfully
+2026-06-30 08:04:04,722 - ERROR - db.pool - Failed to authenticate user: invalid token
+2026-06-30 08:04:07,332 - INFO - cache.manager - Order #7965 created successfully
+2026-06-30 08:04:07,992 - INFO - order.service - Order #2169 created successfully
+2026-06-30 08:04:10,479 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 68ms
+2026-06-30 08:04:13,395 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 281ms
+2026-06-30 08:04:15,894 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:04:16,049 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:04:19,224 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:20,017 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:21,432 - INFO - payment.gateway - User login successful
+2026-06-30 08:04:22,662 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:24,036 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:04:24,090 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:26,690 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:30,539 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:33,496 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:04:34,466 - INFO - auth.service - User login successful
+2026-06-30 08:04:35,146 - INFO - db.pool - Scheduled job 'cleanup' completed in 366ms
+2026-06-30 08:04:37,172 - INFO - order.service - Order #8483 created successfully
+2026-06-30 08:04:40,997 - INFO - payment.gateway - Order #2143 created successfully
+2026-06-30 08:04:44,273 - INFO - db.pool - User login successful
+2026-06-30 08:04:46,698 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:48,109 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:51,015 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:54,115 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:04:54,316 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:04:56,169 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 08:04:57,898 - INFO - db.pool - Order #2225 created successfully
+2026-06-30 08:05:00,785 - INFO - cache.manager - User login successful
+2026-06-30 08:05:02,132 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:05:04,767 - INFO - auth.service - Scheduled job 'cleanup' completed in 387ms
+2026-06-30 08:05:05,220 - INFO - db.pool - User login successful
+2026-06-30 08:05:05,458 - INFO - db.pool - User login successful
+2026-06-30 08:05:06,508 - INFO - auth.service - Order #3785 created successfully
+2026-06-30 08:05:08,124 - INFO - cache.manager - Order #9153 created successfully
+2026-06-30 08:05:10,062 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:05:12,017 - INFO - db.pool - Order #2210 created successfully
+2026-06-30 08:05:13,292 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:05:14,917 - INFO - cache.manager - User login successful
+2026-06-30 08:05:16,178 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 429ms
+2026-06-30 08:05:18,546 - INFO - db.pool - User login successful
+2026-06-30 08:05:19,538 - INFO - order.service - Scheduled job 'cleanup' completed in 330ms
+2026-06-30 08:05:22,364 - INFO - auth.service - Order #2591 created successfully
+2026-06-30 08:05:24,219 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:05:25,477 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:05:29,116 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 136ms
+2026-06-30 08:05:30,374 - INFO - auth.service - Scheduled job 'cleanup' completed in 244ms
+2026-06-30 08:05:31,348 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:05:33,595 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:05:37,013 - INFO - order.service - Scheduled job 'cleanup' completed in 350ms
+2026-06-30 08:05:39,600 - INFO - auth.service - Scheduled job 'cleanup' completed in 336ms
+2026-06-30 08:05:41,551 - INFO - order.service - Scheduled job 'cleanup' completed in 64ms
+2026-06-30 08:05:41,753 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:05:42,358 - INFO - cache.manager - Scheduled job 'cleanup' completed in 219ms
+2026-06-30 08:05:43,040 - INFO - payment.gateway - User login successful
+2026-06-30 08:05:44,235 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:05:48,178 - INFO - db.pool - Scheduled job 'cleanup' completed in 356ms
+2026-06-30 08:05:50,869 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:05:54,294 - INFO - db.pool - Order #1349 created successfully
+2026-06-30 08:05:54,859 - INFO - cache.manager - Order #2124 created successfully
+2026-06-30 08:05:55,793 - INFO - order.service - Order #6383 created successfully
+2026-06-30 08:05:58,284 - ERROR - order.service - Failed to authenticate user: invalid token
+2026-06-30 08:06:01,604 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:06:04,889 - INFO - db.pool - Scheduled job 'cleanup' completed in 94ms
+2026-06-30 08:06:07,977 - INFO - payment.gateway - User login successful
+2026-06-30 08:06:10,129 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:06:13,387 - INFO - auth.service - Scheduled job 'cleanup' completed in 334ms
+2026-06-30 08:06:15,398 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:06:15,778 - INFO - db.pool - Order #2076 created successfully
+2026-06-30 08:06:18,225 - INFO - cache.manager - Scheduled job 'cleanup' completed in 310ms
+2026-06-30 08:06:20,345 - INFO - cache.manager - User login successful
+2026-06-30 08:06:21,275 - INFO - payment.gateway - Order #7779 created successfully
+2026-06-30 08:06:24,313 - WARNING - db.pool - Slow query detected: 1450ms
+2026-06-30 08:06:25,896 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:06:26,341 - INFO - auth.service - Scheduled job 'cleanup' completed in 289ms
+2026-06-30 08:06:28,691 - INFO - payment.gateway - User login successful
+2026-06-30 08:06:31,694 - ERROR - cache.manager - NullPointerException in OrderService.process()
+2026-06-30 08:06:32,168 - INFO - payment.gateway - Order #3535 created successfully
+2026-06-30 08:06:32,661 - INFO - db.pool - Scheduled job 'cleanup' completed in 395ms
+2026-06-30 08:06:36,017 - INFO - order.service - User login successful
+2026-06-30 08:06:39,189 - INFO - order.service - Scheduled job 'cleanup' completed in 8ms
+2026-06-30 08:06:41,558 - INFO - auth.service - User login successful
+2026-06-30 08:06:43,780 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:06:46,785 - INFO - order.service - User login successful
+2026-06-30 08:06:47,038 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 343ms
+2026-06-30 08:06:48,898 - INFO - db.pool - Order #9394 created successfully
+2026-06-30 08:06:50,108 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:06:51,776 - INFO - db.pool - User login successful
+2026-06-30 08:06:54,969 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:06:55,050 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:06:56,042 - INFO - auth.service - Scheduled job 'cleanup' completed in 208ms
+2026-06-30 08:06:57,975 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 298ms
+2026-06-30 08:06:59,735 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:07:03,666 - INFO - auth.service - Scheduled job 'cleanup' completed in 228ms
+2026-06-30 08:07:06,128 - INFO - db.pool - User login successful
+2026-06-30 08:07:07,085 - INFO - auth.service - Order #2251 created successfully
+2026-06-30 08:07:07,929 - INFO - order.service - Scheduled job 'cleanup' completed in 377ms
+2026-06-30 08:07:08,578 - INFO - auth.service - Order #3504 created successfully
+2026-06-30 08:07:11,793 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:07:14,401 - INFO - auth.service - Scheduled job 'cleanup' completed in 230ms
+2026-06-30 08:07:17,037 - INFO - cache.manager - Scheduled job 'cleanup' completed in 185ms
+2026-06-30 08:07:18,978 - INFO - db.pool - User login successful
+2026-06-30 08:07:22,567 - INFO - payment.gateway - User login successful
+2026-06-30 08:07:26,525 - INFO - cache.manager - User login successful
+2026-06-30 08:07:27,891 - INFO - auth.service - Order #2013 created successfully
+2026-06-30 08:07:31,370 - INFO - order.service - User login successful
+2026-06-30 08:07:34,318 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:07:35,895 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:07:36,159 - INFO - auth.service - Scheduled job 'cleanup' completed in 173ms
+2026-06-30 08:07:37,792 - INFO - cache.manager - Order #6461 created successfully
+2026-06-30 08:07:41,596 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:07:43,188 - INFO - cache.manager - Scheduled job 'cleanup' completed in 348ms
+2026-06-30 08:07:45,984 - INFO - db.pool - Scheduled job 'cleanup' completed in 190ms
+2026-06-30 08:07:46,911 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:07:48,172 - INFO - cache.manager - User login successful
+2026-06-30 08:07:51,841 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 310ms
+2026-06-30 08:07:52,631 - INFO - payment.gateway - Order #8170 created successfully
+2026-06-30 08:07:55,628 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:07:56,657 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:07:58,598 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:08:01,993 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:08:04,011 - INFO - auth.service - User login successful
+2026-06-30 08:08:07,186 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:08:09,027 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:08:12,888 - ERROR - payment.gateway - Database connection timeout after 30000ms
+2026-06-30 08:08:13,903 - INFO - auth.service - User login successful
+2026-06-30 08:08:14,358 - INFO - auth.service - Scheduled job 'cleanup' completed in 75ms
+2026-06-30 08:08:17,806 - INFO - cache.manager - Order #8685 created successfully
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:08:18,180 - ERROR - order.service - Failed to authenticate user: invalid token
+2026-06-30 08:08:21,208 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:08:21,757 - ERROR - cache.manager - Payment gateway returned status 503
+2026-06-30 08:08:22,261 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:08:25,254 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 08:08:26,289 - INFO - db.pool - Order #2402 created successfully
+2026-06-30 08:08:28,493 - INFO - payment.gateway - User login successful
+2026-06-30 08:08:30,127 - INFO - auth.service - Scheduled job 'cleanup' completed in 187ms
+2026-06-30 08:08:33,179 - INFO - auth.service - User login successful
+2026-06-30 08:08:34,615 - INFO - payment.gateway - Order #8612 created successfully
+2026-06-30 08:08:37,988 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 08:08:38,217 - INFO - db.pool - User login successful
+2026-06-30 08:08:41,606 - INFO - order.service - Scheduled job 'cleanup' completed in 390ms
+2026-06-30 08:08:45,187 - INFO - db.pool - Scheduled job 'cleanup' completed in 68ms
+2026-06-30 08:08:46,875 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:08:48,429 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 377ms
+2026-06-30 08:08:50,946 - INFO - db.pool - Order #9937 created successfully
+2026-06-30 08:08:52,339 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 313ms
+2026-06-30 08:08:54,207 - INFO - payment.gateway - User login successful
+2026-06-30 08:08:57,498 - INFO - cache.manager - User login successful
+2026-06-30 08:09:00,330 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:09:03,157 - INFO - order.service - User login successful
+2026-06-30 08:09:04,707 - INFO - payment.gateway - User login successful
+2026-06-30 08:09:06,280 - INFO - db.pool - User login successful
+2026-06-30 08:09:08,990 - INFO - order.service - User login successful
+2026-06-30 08:09:10,625 - INFO - db.pool - User login successful
+2026-06-30 08:09:11,553 - INFO - auth.service - Scheduled job 'cleanup' completed in 107ms
+2026-06-30 08:09:11,906 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:09:14,862 - ERROR - db.pool - Unable to write to disk: no space left on device
+2026-06-30 08:09:18,399 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:09:18,946 - INFO - payment.gateway - Order #4878 created successfully
+2026-06-30 08:09:21,265 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:09:22,945 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:09:23,297 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:09:26,132 - INFO - order.service - Order #3981 created successfully
+2026-06-30 08:09:29,912 - INFO - db.pool - User login successful
+2026-06-30 08:09:31,283 - INFO - cache.manager - Order #6669 created successfully
+2026-06-30 08:09:34,797 - ERROR - cache.manager - Failed to authenticate user: invalid token
+2026-06-30 08:09:37,407 - INFO - order.service - User login successful
+2026-06-30 08:09:39,835 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:09:43,423 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:09:44,336 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:09:48,304 - INFO - payment.gateway - Order #7653 created successfully
+2026-06-30 08:09:48,599 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:09:50,042 - INFO - db.pool - Scheduled job 'cleanup' completed in 380ms
+2026-06-30 08:09:50,627 - INFO - payment.gateway - User login successful
+2026-06-30 08:09:52,518 - INFO - payment.gateway - User login successful
+2026-06-30 08:09:54,280 - INFO - cache.manager - Order #6364 created successfully
+2026-06-30 08:09:55,107 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:09:57,194 - ERROR - cache.manager - Payment gateway returned status 503
+2026-06-30 08:09:58,230 - INFO - db.pool - Scheduled job 'cleanup' completed in 30ms
+2026-06-30 08:10:01,894 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:10:03,709 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:10:05,257 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:10:06,791 - INFO - payment.gateway - User login successful
+2026-06-30 08:10:07,986 - INFO - payment.gateway - User login successful
+2026-06-30 08:10:09,424 - INFO - cache.manager - Scheduled job 'cleanup' completed in 106ms
+2026-06-30 08:10:11,522 - ERROR - order.service - Database connection timeout after 30000ms
+2026-06-30 08:10:14,865 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:10:18,729 - INFO - db.pool - Order #7438 created successfully
+2026-06-30 08:10:20,856 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:10:23,665 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:10:27,396 - INFO - cache.manager - User login successful
+2026-06-30 08:10:30,400 - ERROR - order.service - Payment gateway returned status 503
+2026-06-30 08:10:33,403 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:10:37,336 - INFO - db.pool - Order #1310 created successfully
+2026-06-30 08:10:39,077 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:10:42,702 - INFO - order.service - User login successful
+2026-06-30 08:10:45,464 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:10:47,697 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 317ms
+2026-06-30 08:10:48,756 - INFO - db.pool - Scheduled job 'cleanup' completed in 487ms
+2026-06-30 08:10:51,693 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:10:55,570 - INFO - cache.manager - Scheduled job 'cleanup' completed in 67ms
+2026-06-30 08:10:57,175 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:10:58,403 - INFO - payment.gateway - User login successful
+2026-06-30 08:11:01,514 - INFO - cache.manager - Order #9824 created successfully
+2026-06-30 08:11:02,126 - WARNING - order.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:11:05,883 - INFO - payment.gateway - Order #1860 created successfully
+2026-06-30 08:11:07,867 - WARNING - auth.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:11:11,722 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:11:14,868 - INFO - auth.service - Scheduled job 'cleanup' completed in 335ms
+2026-06-30 08:11:15,284 - INFO - auth.service - Order #9767 created successfully
+2026-06-30 08:11:16,051 - INFO - payment.gateway - Order #1595 created successfully
+2026-06-30 08:11:16,864 - INFO - db.pool - Scheduled job 'cleanup' completed in 9ms
+2026-06-30 08:11:17,353 - INFO - cache.manager - Scheduled job 'cleanup' completed in 237ms
+2026-06-30 08:11:21,045 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:11:24,089 - INFO - db.pool - Scheduled job 'cleanup' completed in 12ms
+2026-06-30 08:11:26,464 - INFO - payment.gateway - Order #3875 created successfully
+2026-06-30 08:11:28,624 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:11:32,507 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 125ms
+2026-06-30 08:11:36,464 - INFO - db.pool - User login successful
+2026-06-30 08:11:36,768 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:11:40,599 - INFO - db.pool - Scheduled job 'cleanup' completed in 332ms
+2026-06-30 08:11:41,553 - INFO - payment.gateway - Order #8834 created successfully
+2026-06-30 08:11:44,084 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:11:46,920 - INFO - cache.manager - User login successful
+2026-06-30 08:11:47,289 - INFO - cache.manager - User login successful
+2026-06-30 08:11:48,167 - INFO - cache.manager - Order #3695 created successfully
+2026-06-30 08:11:51,003 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:11:51,280 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:11:54,085 - INFO - auth.service - User login successful
+2026-06-30 08:11:56,503 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:11:58,769 - INFO - db.pool - User login successful
+2026-06-30 08:12:01,968 - WARNING - db.pool - Slow query detected: 1450ms
+2026-06-30 08:12:03,584 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:12:07,157 - INFO - cache.manager - Order #9802 created successfully
+2026-06-30 08:12:08,119 - INFO - cache.manager - User login successful
+2026-06-30 08:12:09,722 - INFO - order.service - Order #8546 created successfully
+2026-06-30 08:12:13,611 - INFO - payment.gateway - User login successful
+2026-06-30 08:12:17,495 - INFO - auth.service - User login successful
+2026-06-30 08:12:17,682 - INFO - auth.service - User login successful
+2026-06-30 08:12:18,691 - INFO - db.pool - User login successful
+2026-06-30 08:12:22,494 - INFO - db.pool - Scheduled job 'cleanup' completed in 126ms
+2026-06-30 08:12:25,248 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:12:27,721 - INFO - payment.gateway - Order #7999 created successfully
+2026-06-30 08:12:29,181 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:12:30,459 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:12:33,407 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 08:12:35,163 - INFO - db.pool - Order #7363 created successfully
+2026-06-30 08:12:37,861 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:12:40,878 - INFO - cache.manager - User login successful
+2026-06-30 08:12:44,506 - ERROR - cache.manager - Unable to write to disk: no space left on device
+2026-06-30 08:12:45,411 - INFO - auth.service - Scheduled job 'cleanup' completed in 494ms
+2026-06-30 08:12:46,239 - INFO - order.service - User login successful
+2026-06-30 08:12:49,171 - INFO - db.pool - Order #6269 created successfully
+2026-06-30 08:12:51,406 - INFO - cache.manager - Scheduled job 'cleanup' completed in 189ms
+2026-06-30 08:12:53,364 - WARNING - db.pool - Slow query detected: 1450ms
+2026-06-30 08:12:54,932 - INFO - order.service - User login successful
+2026-06-30 08:12:57,248 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:12:58,853 - INFO - db.pool - Order #9180 created successfully
+2026-06-30 08:13:02,268 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:13:05,268 - INFO - auth.service - Order #9882 created successfully
+2026-06-30 08:13:08,754 - INFO - order.service - User login successful
+2026-06-30 08:13:09,751 - ERROR - auth.service - Failed to authenticate user: invalid token
+2026-06-30 08:13:11,668 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:13:13,402 - ERROR - db.pool - Unable to write to disk: no space left on device
+2026-06-30 08:13:14,626 - ERROR - order.service - Payment gateway returned status 503
+2026-06-30 08:13:15,070 - INFO - cache.manager - Order #4144 created successfully
+2026-06-30 08:13:16,571 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:13:17,617 - INFO - auth.service - Order #5914 created successfully
+2026-06-30 08:13:21,182 - INFO - payment.gateway - User login successful
+2026-06-30 08:13:23,181 - ERROR - order.service - Database connection timeout after 30000ms
+2026-06-30 08:13:26,693 - INFO - cache.manager - Scheduled job 'cleanup' completed in 463ms
+2026-06-30 08:13:27,684 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:13:28,882 - INFO - db.pool - User login successful
+2026-06-30 08:13:29,780 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:13:32,151 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:13:32,774 - INFO - db.pool - User login successful
+2026-06-30 08:13:34,614 - INFO - cache.manager - User login successful
+2026-06-30 08:13:36,288 - INFO - db.pool - Scheduled job 'cleanup' completed in 329ms
+2026-06-30 08:13:38,183 - INFO - order.service - Scheduled job 'cleanup' completed in 226ms
+2026-06-30 08:13:40,939 - INFO - auth.service - Scheduled job 'cleanup' completed in 370ms
+2026-06-30 08:13:41,620 - INFO - db.pool - Order #7383 created successfully
+2026-06-30 08:13:41,691 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:13:42,098 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:13:43,819 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:13:46,314 - INFO - db.pool - Scheduled job 'cleanup' completed in 11ms
+2026-06-30 08:13:49,555 - WARNING - cache.manager - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:13:52,412 - INFO - db.pool - Order #5405 created successfully
+2026-06-30 08:13:52,721 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:13:55,976 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:13:58,056 - INFO - order.service - Order #8501 created successfully
+2026-06-30 08:14:01,992 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:14:05,415 - INFO - cache.manager - Order #5922 created successfully
+2026-06-30 08:14:06,287 - INFO - db.pool - Order #7524 created successfully
+2026-06-30 08:14:09,183 - INFO - db.pool - Order #6339 created successfully
+2026-06-30 08:14:10,842 - INFO - cache.manager - Order #9939 created successfully
+2026-06-30 08:14:13,870 - INFO - db.pool - Order #8183 created successfully
+2026-06-30 08:14:14,203 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:14:16,950 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:14:19,449 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:14:22,737 - INFO - order.service - User login successful
+2026-06-30 08:14:24,241 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:14:27,065 - INFO - auth.service - Scheduled job 'cleanup' completed in 59ms
+2026-06-30 08:14:28,024 - INFO - payment.gateway - Order #8303 created successfully
+2026-06-30 08:14:30,857 - INFO - payment.gateway - Order #6651 created successfully
+2026-06-30 08:14:32,610 - INFO - order.service - User login successful
+2026-06-30 08:14:34,065 - INFO - db.pool - Order #9537 created successfully
+2026-06-30 08:14:35,909 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:14:38,870 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:14:39,593 - INFO - cache.manager - Order #9454 created successfully
+2026-06-30 08:14:41,936 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:14:42,749 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:14:44,640 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:14:47,771 - INFO - cache.manager - User login successful
+2026-06-30 08:14:49,156 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:14:51,210 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 317ms
+2026-06-30 08:14:52,685 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:14:55,152 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:14:56,452 - WARNING - order.service - Retry attempt 2/3 for external service call
+2026-06-30 08:14:58,215 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:01,105 - INFO - db.pool - Order #3733 created successfully
+2026-06-30 08:15:02,443 - INFO - auth.service - User login successful
+2026-06-30 08:15:03,292 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:06,782 - INFO - auth.service - Order #2354 created successfully
+2026-06-30 08:15:07,735 - INFO - db.pool - Scheduled job 'cleanup' completed in 280ms
+2026-06-30 08:15:09,658 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:12,882 - INFO - auth.service - Scheduled job 'cleanup' completed in 426ms
+2026-06-30 08:15:14,739 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:14,921 - INFO - auth.service - Scheduled job 'cleanup' completed in 229ms
+2026-06-30 08:15:15,941 - INFO - cache.manager - Scheduled job 'cleanup' completed in 89ms
+2026-06-30 08:15:16,837 - INFO - db.pool - User login successful
+2026-06-30 08:15:17,576 - INFO - db.pool - Scheduled job 'cleanup' completed in 298ms
+2026-06-30 08:15:19,733 - INFO - payment.gateway - User login successful
+2026-06-30 08:15:20,918 - INFO - order.service - Order #3174 created successfully
+2026-06-30 08:15:24,361 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:26,982 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:30,103 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 491ms
+2026-06-30 08:15:30,163 - INFO - db.pool - User login successful
+2026-06-30 08:15:33,472 - INFO - order.service - Order #8039 created successfully
+2026-06-30 08:15:34,844 - INFO - order.service - Scheduled job 'cleanup' completed in 300ms
+2026-06-30 08:15:36,881 - INFO - payment.gateway - User login successful
+2026-06-30 08:15:40,737 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:43,607 - INFO - db.pool - Scheduled job 'cleanup' completed in 452ms
+2026-06-30 08:15:45,133 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 31ms
+2026-06-30 08:15:48,156 - INFO - auth.service - Order #8032 created successfully
+2026-06-30 08:15:48,210 - INFO - order.service - User login successful
+2026-06-30 08:15:50,082 - ERROR - auth.service - NullPointerException in OrderService.process()
+2026-06-30 08:15:51,861 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:55,212 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:15:55,823 - INFO - cache.manager - Order #3340 created successfully
+2026-06-30 08:15:58,372 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:59,042 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:15:59,596 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:16:00,218 - INFO - cache.manager - User login successful
+2026-06-30 08:16:02,756 - INFO - cache.manager - User login successful
+2026-06-30 08:16:03,578 - INFO - order.service - Scheduled job 'cleanup' completed in 406ms
+2026-06-30 08:16:04,089 - INFO - auth.service - User login successful
+2026-06-30 08:16:07,964 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:16:11,138 - INFO - auth.service - User login successful
+2026-06-30 08:16:12,071 - ERROR - payment.gateway - Database connection timeout after 30000ms
+2026-06-30 08:16:14,695 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:16:16,942 - INFO - db.pool - Order #5546 created successfully
+2026-06-30 08:16:20,764 - INFO - payment.gateway - Order #9788 created successfully
+2026-06-30 08:16:23,940 - INFO - payment.gateway - User login successful
+2026-06-30 08:16:27,457 - INFO - payment.gateway - Order #2412 created successfully
+2026-06-30 08:16:30,014 - INFO - auth.service - Scheduled job 'cleanup' completed in 66ms
+2026-06-30 08:16:32,937 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:16:36,194 - INFO - order.service - Scheduled job 'cleanup' completed in 195ms
+2026-06-30 08:16:39,821 - INFO - payment.gateway - User login successful
+2026-06-30 08:16:40,132 - INFO - cache.manager - User login successful
+2026-06-30 08:16:42,228 - INFO - db.pool - Order #7024 created successfully
+2026-06-30 08:16:45,940 - INFO - cache.manager - User login successful
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:16:49,507 - INFO - db.pool - Order #1753 created successfully
+2026-06-30 08:16:50,171 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:16:53,145 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:16:56,145 - INFO - cache.manager - User login successful
+2026-06-30 08:16:56,410 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:16:58,365 - INFO - cache.manager - Scheduled job 'cleanup' completed in 49ms
+2026-06-30 08:16:59,926 - INFO - db.pool - Scheduled job 'cleanup' completed in 242ms
+2026-06-30 08:17:01,996 - INFO - order.service - Order #9954 created successfully
+2026-06-30 08:17:05,865 - INFO - auth.service - Order #9872 created successfully
+2026-06-30 08:17:05,920 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:17:06,945 - INFO - db.pool - User login successful
+2026-06-30 08:17:10,768 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:17:12,888 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 08:17:13,193 - INFO - db.pool - Order #4879 created successfully
+2026-06-30 08:17:17,036 - INFO - db.pool - Scheduled job 'cleanup' completed in 236ms
+2026-06-30 08:17:20,950 - INFO - order.service - User login successful
+2026-06-30 08:17:22,286 - INFO - db.pool - Scheduled job 'cleanup' completed in 236ms
+2026-06-30 08:17:25,827 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:17:28,731 - INFO - auth.service - Order #6370 created successfully
+2026-06-30 08:17:30,238 - INFO - order.service - User login successful
+2026-06-30 08:17:31,944 - INFO - auth.service - Order #2551 created successfully
+2026-06-30 08:17:32,566 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:17:35,989 - INFO - auth.service - User login successful
+2026-06-30 08:17:36,303 - WARNING - order.service - Slow query detected: 1450ms
+2026-06-30 08:17:39,823 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 26ms
+2026-06-30 08:17:43,658 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:17:44,415 - INFO - payment.gateway - Order #5505 created successfully
+2026-06-30 08:17:44,606 - INFO - payment.gateway - Order #5835 created successfully
+2026-06-30 08:17:46,618 - ERROR - payment.gateway - NullPointerException in OrderService.process()
+2026-06-30 08:17:47,484 - INFO - auth.service - Order #9907 created successfully
+2026-06-30 08:17:50,736 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:17:53,102 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:17:54,049 - ERROR - auth.service - NullPointerException in OrderService.process()
+2026-06-30 08:17:56,031 - INFO - order.service - Order #3615 created successfully
+2026-06-30 08:17:57,172 - INFO - payment.gateway - User login successful
+2026-06-30 08:18:00,659 - INFO - cache.manager - Order #3885 created successfully
+2026-06-30 08:18:03,732 - INFO - cache.manager - User login successful
+2026-06-30 08:18:06,088 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:18:06,507 - ERROR - order.service - Unable to write to disk: no space left on device
+2026-06-30 08:18:08,514 - ERROR - order.service - Unable to write to disk: no space left on device
+2026-06-30 08:18:09,959 - INFO - order.service - Scheduled job 'cleanup' completed in 16ms
+2026-06-30 08:18:13,765 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:18:17,749 - ERROR - cache.manager - Payment gateway returned status 503
+2026-06-30 08:18:19,035 - INFO - payment.gateway - Order #8157 created successfully
+2026-06-30 08:18:19,798 - INFO - cache.manager - Scheduled job 'cleanup' completed in 345ms
+2026-06-30 08:18:21,397 - INFO - auth.service - Scheduled job 'cleanup' completed in 95ms
+2026-06-30 08:18:25,332 - INFO - db.pool - User login successful
+2026-06-30 08:18:27,886 - INFO - db.pool - User login successful
+2026-06-30 08:18:28,910 - INFO - auth.service - Scheduled job 'cleanup' completed in 330ms
+2026-06-30 08:18:31,704 - INFO - db.pool - Scheduled job 'cleanup' completed in 10ms
+2026-06-30 08:18:34,593 - ERROR - auth.service - NullPointerException in OrderService.process()
+2026-06-30 08:18:34,840 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:18:36,441 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:18:38,858 - INFO - auth.service - Order #3664 created successfully
+2026-06-30 08:18:39,044 - INFO - auth.service - Scheduled job 'cleanup' completed in 492ms
+2026-06-30 08:18:39,790 - INFO - auth.service - Order #2228 created successfully
+2026-06-30 08:18:42,353 - INFO - order.service - User login successful
+2026-06-30 08:18:44,181 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:18:45,009 - INFO - order.service - Scheduled job 'cleanup' completed in 157ms
+2026-06-30 08:18:46,668 - INFO - db.pool - Cache warmed for region 'us-east-1'
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:18:47,076 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:18:49,740 - INFO - auth.service - User login successful
+2026-06-30 08:18:51,418 - INFO - cache.manager - Scheduled job 'cleanup' completed in 333ms
+2026-06-30 08:18:52,987 - INFO - auth.service - Scheduled job 'cleanup' completed in 233ms
+2026-06-30 08:18:54,941 - INFO - auth.service - Scheduled job 'cleanup' completed in 82ms
+2026-06-30 08:18:56,399 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:18:59,801 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:19:03,548 - INFO - cache.manager - User login successful
+2026-06-30 08:19:06,373 - INFO - payment.gateway - Order #2970 created successfully
+2026-06-30 08:19:07,107 - INFO - payment.gateway - Order #3067 created successfully
+2026-06-30 08:19:09,955 - INFO - auth.service - Order #5225 created successfully
+2026-06-30 08:19:12,283 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 271ms
+2026-06-30 08:19:12,383 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:19:14,841 - INFO - auth.service - User login successful
+2026-06-30 08:19:18,444 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 140ms
+2026-06-30 08:19:20,837 - INFO - payment.gateway - User login successful
+2026-06-30 08:19:23,380 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:19:23,631 - INFO - db.pool - Scheduled job 'cleanup' completed in 15ms
+2026-06-30 08:19:24,922 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:19:28,018 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 378ms
+2026-06-30 08:19:28,433 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:19:31,593 - INFO - order.service - Scheduled job 'cleanup' completed in 268ms
+2026-06-30 08:19:34,549 - INFO - cache.manager - Order #9589 created successfully
+2026-06-30 08:19:35,388 - INFO - auth.service - Order #1944 created successfully
+2026-06-30 08:19:39,198 - INFO - payment.gateway - Order #5488 created successfully
+2026-06-30 08:19:41,850 - INFO - payment.gateway - User login successful
+2026-06-30 08:19:42,627 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:19:43,736 - INFO - payment.gateway - User login successful
+2026-06-30 08:19:47,283 - INFO - order.service - Order #4626 created successfully
+2026-06-30 08:19:48,435 - INFO - order.service - User login successful
+2026-06-30 08:19:50,947 - INFO - db.pool - Order #5135 created successfully
+2026-06-30 08:19:53,902 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:19:54,845 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:19:58,349 - INFO - auth.service - Scheduled job 'cleanup' completed in 355ms
+2026-06-30 08:19:59,776 - INFO - db.pool - Scheduled job 'cleanup' completed in 138ms
+2026-06-30 08:20:01,944 - INFO - db.pool - User login successful
+2026-06-30 08:20:04,948 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:20:06,712 - INFO - order.service - User login successful
+2026-06-30 08:20:09,376 - INFO - order.service - Scheduled job 'cleanup' completed in 158ms
+2026-06-30 08:20:13,016 - INFO - order.service - Scheduled job 'cleanup' completed in 246ms
+2026-06-30 08:20:16,036 - INFO - auth.service - Order #6499 created successfully
+2026-06-30 08:20:17,000 - INFO - db.pool - Scheduled job 'cleanup' completed in 408ms
+2026-06-30 08:20:19,448 - INFO - cache.manager - User login successful
+2026-06-30 08:20:22,040 - ERROR - cache.manager - Failed to authenticate user: invalid token
+2026-06-30 08:20:24,878 - INFO - order.service - Scheduled job 'cleanup' completed in 32ms
+2026-06-30 08:20:25,748 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:20:27,795 - INFO - auth.service - Order #6134 created successfully
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:20:28,965 - INFO - auth.service - Order #3595 created successfully
+2026-06-30 08:20:30,791 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:20:30,995 - INFO - db.pool - Scheduled job 'cleanup' completed in 461ms
+2026-06-30 08:20:33,220 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:20:36,862 - INFO - cache.manager - Order #2682 created successfully
+2026-06-30 08:20:37,596 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 08:20:39,513 - INFO - order.service - Scheduled job 'cleanup' completed in 459ms
+2026-06-30 08:20:43,255 - INFO - payment.gateway - Order #3701 created successfully
+2026-06-30 08:20:44,223 - INFO - auth.service - Order #4460 created successfully
+2026-06-30 08:20:44,965 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:20:46,062 - INFO - auth.service - User login successful
+2026-06-30 08:20:46,192 - ERROR - payment.gateway - Database connection timeout after 30000ms
+2026-06-30 08:20:46,748 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:20:49,508 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:20:50,119 - INFO - cache.manager - User login successful
+2026-06-30 08:20:50,635 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:20:54,090 - INFO - payment.gateway - Order #6864 created successfully
+2026-06-30 08:20:54,301 - INFO - order.service - Order #8875 created successfully
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:20:57,102 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:20:57,762 - INFO - db.pool - User login successful
+2026-06-30 08:20:59,682 - INFO - auth.service - Scheduled job 'cleanup' completed in 242ms
+2026-06-30 08:21:00,447 - INFO - db.pool - Scheduled job 'cleanup' completed in 415ms
+2026-06-30 08:21:00,971 - WARNING - auth.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:21:03,738 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 462ms
+2026-06-30 08:21:04,886 - INFO - db.pool - User login successful
+2026-06-30 08:21:06,577 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:21:08,585 - INFO - auth.service - Order #2852 created successfully
+2026-06-30 08:21:12,093 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:21:14,473 - INFO - db.pool - Order #7221 created successfully
+2026-06-30 08:21:18,056 - INFO - payment.gateway - Order #8914 created successfully
+2026-06-30 08:21:19,790 - INFO - db.pool - User login successful
+2026-06-30 08:21:23,396 - INFO - cache.manager - Order #6542 created successfully
+2026-06-30 08:21:25,978 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:21:28,798 - INFO - order.service - Order #1894 created successfully
+2026-06-30 08:21:30,770 - INFO - payment.gateway - Order #2226 created successfully
+2026-06-30 08:21:32,175 - INFO - cache.manager - User login successful
+2026-06-30 08:21:33,876 - INFO - cache.manager - User login successful
+2026-06-30 08:21:37,434 - INFO - auth.service - Scheduled job 'cleanup' completed in 259ms
+2026-06-30 08:21:39,172 - ERROR - auth.service - Unable to write to disk: no space left on device
+2026-06-30 08:21:42,465 - INFO - order.service - Scheduled job 'cleanup' completed in 292ms
+2026-06-30 08:21:44,383 - INFO - order.service - Scheduled job 'cleanup' completed in 423ms
+2026-06-30 08:21:45,792 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:21:48,952 - INFO - db.pool - User login successful
+2026-06-30 08:21:50,533 - INFO - order.service - User login successful
+2026-06-30 08:21:53,624 - INFO - order.service - User login successful
+2026-06-30 08:21:57,484 - INFO - order.service - Order #8488 created successfully
+2026-06-30 08:21:57,975 - INFO - payment.gateway - User login successful
+2026-06-30 08:22:00,438 - INFO - cache.manager - Order #9172 created successfully
+2026-06-30 08:22:02,754 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:22:03,515 - INFO - cache.manager - Order #2696 created successfully
+2026-06-30 08:22:04,883 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:22:08,879 - INFO - order.service - Scheduled job 'cleanup' completed in 417ms
+2026-06-30 08:22:11,396 - INFO - db.pool - Scheduled job 'cleanup' completed in 445ms
+2026-06-30 08:22:15,277 - INFO - cache.manager - Order #4291 created successfully
+2026-06-30 08:22:18,139 - INFO - cache.manager - Order #3913 created successfully
+2026-06-30 08:22:19,509 - INFO - cache.manager - Scheduled job 'cleanup' completed in 303ms
+2026-06-30 08:22:22,467 - INFO - auth.service - Scheduled job 'cleanup' completed in 418ms
+2026-06-30 08:22:22,620 - INFO - db.pool - User login successful
+2026-06-30 08:22:23,329 - INFO - auth.service - Scheduled job 'cleanup' completed in 434ms
+2026-06-30 08:22:24,587 - INFO - payment.gateway - User login successful
+2026-06-30 08:22:28,192 - INFO - cache.manager - Order #7371 created successfully
+2026-06-30 08:22:31,513 - INFO - payment.gateway - User login successful
+2026-06-30 08:22:34,369 - INFO - db.pool - User login successful
+2026-06-30 08:22:37,977 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:22:40,265 - INFO - payment.gateway - Order #4170 created successfully
+2026-06-30 08:22:43,111 - ERROR - cache.manager - Failed to authenticate user: invalid token
+2026-06-30 08:22:43,327 - INFO - cache.manager - Scheduled job 'cleanup' completed in 87ms
+2026-06-30 08:22:43,400 - INFO - db.pool - Order #1654 created successfully
+2026-06-30 08:22:46,618 - INFO - cache.manager - Scheduled job 'cleanup' completed in 409ms
+2026-06-30 08:22:46,966 - INFO - order.service - Scheduled job 'cleanup' completed in 117ms
+2026-06-30 08:22:50,236 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:22:51,192 - INFO - db.pool - Scheduled job 'cleanup' completed in 189ms
+2026-06-30 08:22:54,324 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:22:58,078 - INFO - db.pool - Order #1653 created successfully
+2026-06-30 08:23:01,389 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:23:03,556 - INFO - cache.manager - Scheduled job 'cleanup' completed in 416ms
+2026-06-30 08:23:03,785 - INFO - auth.service - Order #6248 created successfully
+2026-06-30 08:23:04,520 - INFO - order.service - User login successful
+2026-06-30 08:23:06,307 - INFO - payment.gateway - Order #9810 created successfully
+2026-06-30 08:23:10,206 - ERROR - auth.service - Failed to authenticate user: invalid token
+2026-06-30 08:23:11,614 - ERROR - auth.service - Database connection timeout after 30000ms
+2026-06-30 08:23:12,695 - INFO - payment.gateway - Order #5237 created successfully
+2026-06-30 08:23:14,401 - INFO - auth.service - User login successful
+2026-06-30 08:23:17,078 - INFO - auth.service - User login successful
+2026-06-30 08:23:19,187 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:23:22,371 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:23:24,606 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:23:28,289 - INFO - cache.manager - Scheduled job 'cleanup' completed in 288ms
+2026-06-30 08:23:28,510 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 08:23:32,438 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:23:36,197 - INFO - order.service - Order #3637 created successfully
+2026-06-30 08:23:37,282 - WARNING - cache.manager - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:23:40,819 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:23:41,677 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:23:42,687 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:23:44,582 - INFO - cache.manager - Scheduled job 'cleanup' completed in 294ms
+2026-06-30 08:23:45,927 - INFO - order.service - Order #1079 created successfully
+2026-06-30 08:23:48,894 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:23:51,946 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:23:53,990 - INFO - db.pool - Order #2343 created successfully
+2026-06-30 08:23:54,613 - INFO - auth.service - Order #5312 created successfully
+2026-06-30 08:23:58,317 - ERROR - auth.service - Unable to write to disk: no space left on device
+2026-06-30 08:24:00,738 - INFO - db.pool - Order #1600 created successfully
+2026-06-30 08:24:02,998 - INFO - order.service - Order #6993 created successfully
+2026-06-30 08:24:05,463 - INFO - cache.manager - Scheduled job 'cleanup' completed in 242ms
+2026-06-30 08:24:07,138 - INFO - cache.manager - User login successful
+2026-06-30 08:24:10,289 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:24:13,039 - INFO - db.pool - Order #8921 created successfully
+2026-06-30 08:24:16,207 - INFO - order.service - User login successful
+2026-06-30 08:24:17,103 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 245ms
+2026-06-30 08:24:17,316 - INFO - cache.manager - Scheduled job 'cleanup' completed in 365ms
+2026-06-30 08:24:18,486 - INFO - order.service - Scheduled job 'cleanup' completed in 296ms
+2026-06-30 08:24:20,086 - INFO - payment.gateway - User login successful
+2026-06-30 08:24:21,048 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 254ms
+2026-06-30 08:24:21,125 - INFO - order.service - Order #8207 created successfully
+2026-06-30 08:24:23,810 - INFO - db.pool - Order #4062 created successfully
+2026-06-30 08:24:27,206 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:24:30,206 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:24:30,916 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:24:33,392 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:24:34,123 - INFO - payment.gateway - Order #9464 created successfully
+2026-06-30 08:24:36,481 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 115ms
+2026-06-30 08:24:38,461 - INFO - payment.gateway - Order #4594 created successfully
+2026-06-30 08:24:41,765 - INFO - order.service - Order #9369 created successfully
+2026-06-30 08:24:43,218 - INFO - payment.gateway - User login successful
+2026-06-30 08:24:43,335 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:24:47,077 - INFO - auth.service - User login successful
+2026-06-30 08:24:49,827 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:24:51,394 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:24:53,005 - INFO - db.pool - User login successful
+2026-06-30 08:24:54,007 - INFO - cache.manager - User login successful
+2026-06-30 08:24:54,831 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:24:57,009 - ERROR - db.pool - Failed to authenticate user: invalid token
+2026-06-30 08:24:57,495 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:24:59,279 - INFO - order.service - Scheduled job 'cleanup' completed in 391ms
+2026-06-30 08:25:02,539 - INFO - cache.manager - Order #7065 created successfully
+2026-06-30 08:25:03,845 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:25:05,724 - INFO - cache.manager - Order #2642 created successfully
+2026-06-30 08:25:07,160 - INFO - auth.service - User login successful
+2026-06-30 08:25:10,582 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 08:25:11,540 - INFO - payment.gateway - User login successful
+2026-06-30 08:25:13,724 - INFO - payment.gateway - User login successful
+2026-06-30 08:25:14,600 - INFO - cache.manager - Scheduled job 'cleanup' completed in 22ms
+2026-06-30 08:25:17,510 - INFO - order.service - Order #1590 created successfully
+2026-06-30 08:25:18,204 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:25:19,872 - INFO - auth.service - Order #9482 created successfully
+2026-06-30 08:25:22,173 - INFO - db.pool - Scheduled job 'cleanup' completed in 498ms
+2026-06-30 08:25:26,167 - WARNING - cache.manager - Slow query detected: 1450ms
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:25:26,933 - INFO - db.pool - User login successful
+2026-06-30 08:25:27,462 - INFO - cache.manager - Scheduled job 'cleanup' completed in 421ms
+2026-06-30 08:25:29,325 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:25:31,254 - INFO - db.pool - User login successful
+2026-06-30 08:25:33,899 - INFO - db.pool - Order #4767 created successfully
+2026-06-30 08:25:35,395 - INFO - db.pool - User login successful
+2026-06-30 08:25:38,204 - INFO - order.service - Scheduled job 'cleanup' completed in 288ms
+2026-06-30 08:25:39,702 - INFO - order.service - Scheduled job 'cleanup' completed in 489ms
+2026-06-30 08:25:40,569 - INFO - order.service - Order #5348 created successfully
+2026-06-30 08:25:41,641 - INFO - auth.service - Scheduled job 'cleanup' completed in 403ms
+2026-06-30 08:25:42,012 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:25:45,535 - INFO - cache.manager - Scheduled job 'cleanup' completed in 464ms
+2026-06-30 08:25:47,595 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:25:50,007 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:25:50,190 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:25:52,124 - INFO - order.service - User login successful
+2026-06-30 08:25:52,586 - INFO - db.pool - Scheduled job 'cleanup' completed in 285ms
+2026-06-30 08:25:54,566 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 99ms
+2026-06-30 08:25:56,332 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 442ms
+2026-06-30 08:25:57,118 - INFO - db.pool - Order #2636 created successfully
+2026-06-30 08:25:59,442 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:25:59,531 - WARNING - order.service - Slow query detected: 1450ms
+2026-06-30 08:26:03,060 - INFO - db.pool - Scheduled job 'cleanup' completed in 158ms
+2026-06-30 08:26:05,435 - ERROR - order.service - Database connection timeout after 30000ms
+2026-06-30 08:26:08,818 - INFO - db.pool - User login successful
+2026-06-30 08:26:10,343 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 15ms
+2026-06-30 08:26:13,945 - INFO - db.pool - Order #9821 created successfully
+2026-06-30 08:26:16,752 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:26:19,389 - INFO - cache.manager - Order #6527 created successfully
+2026-06-30 08:26:22,916 - INFO - order.service - User login successful
+2026-06-30 08:26:25,640 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 143ms
+2026-06-30 08:26:29,535 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:26:30,097 - INFO - order.service - Scheduled job 'cleanup' completed in 112ms
+2026-06-30 08:26:30,538 - ERROR - cache.manager - Payment gateway returned status 503
+2026-06-30 08:26:33,745 - INFO - cache.manager - User login successful
+2026-06-30 08:26:36,477 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:26:38,342 - INFO - order.service - Order #9630 created successfully
+2026-06-30 08:26:41,109 - INFO - cache.manager - Scheduled job 'cleanup' completed in 244ms
+2026-06-30 08:26:43,405 - INFO - cache.manager - Order #8480 created successfully
+2026-06-30 08:26:46,075 - INFO - cache.manager - Scheduled job 'cleanup' completed in 251ms
+2026-06-30 08:26:46,491 - INFO - order.service - Scheduled job 'cleanup' completed in 138ms
+2026-06-30 08:26:46,541 - INFO - payment.gateway - Order #6634 created successfully
+2026-06-30 08:26:49,408 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:26:51,903 - INFO - order.service - User login successful
+2026-06-30 08:26:54,249 - INFO - payment.gateway - Order #3675 created successfully
+2026-06-30 08:26:55,202 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:26:58,056 - INFO - auth.service - Scheduled job 'cleanup' completed in 101ms
+2026-06-30 08:26:59,292 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:27:02,211 - INFO - order.service - Order #6253 created successfully
+2026-06-30 08:27:04,452 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 08:27:07,431 - INFO - order.service - User login successful
+2026-06-30 08:27:08,370 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 195ms
+2026-06-30 08:27:08,549 - INFO - payment.gateway - Order #1918 created successfully
+2026-06-30 08:27:10,524 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:27:11,073 - INFO - payment.gateway - Order #7304 created successfully
+2026-06-30 08:27:11,260 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:27:12,163 - INFO - auth.service - Scheduled job 'cleanup' completed in 86ms
+2026-06-30 08:27:14,464 - INFO - db.pool - Scheduled job 'cleanup' completed in 331ms
+2026-06-30 08:27:18,149 - ERROR - auth.service - Failed to authenticate user: invalid token
+2026-06-30 08:27:19,977 - INFO - auth.service - Order #5523 created successfully
+2026-06-30 08:27:21,022 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:27:23,018 - INFO - auth.service - Order #7084 created successfully
+2026-06-30 08:27:25,115 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:27:27,805 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:27:29,152 - INFO - order.service - Scheduled job 'cleanup' completed in 380ms
+2026-06-30 08:27:30,749 - INFO - auth.service - Order #5107 created successfully
+2026-06-30 08:27:32,591 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:27:33,966 - INFO - cache.manager - Scheduled job 'cleanup' completed in 40ms
+2026-06-30 08:27:35,227 - INFO - cache.manager - Scheduled job 'cleanup' completed in 5ms
+2026-06-30 08:27:36,036 - INFO - auth.service - Scheduled job 'cleanup' completed in 169ms
+2026-06-30 08:27:38,293 - INFO - payment.gateway - Order #9586 created successfully
+2026-06-30 08:27:38,974 - INFO - db.pool - Scheduled job 'cleanup' completed in 333ms
+2026-06-30 08:27:41,167 - INFO - auth.service - User login successful
+2026-06-30 08:27:43,205 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:27:44,846 - INFO - order.service - Scheduled job 'cleanup' completed in 192ms
+2026-06-30 08:27:45,186 - ERROR - payment.gateway - Failed to authenticate user: invalid token
+2026-06-30 08:27:48,644 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 08:27:52,537 - INFO - cache.manager - Scheduled job 'cleanup' completed in 426ms
+2026-06-30 08:27:52,753 - INFO - order.service - Scheduled job 'cleanup' completed in 488ms
+2026-06-30 08:27:53,200 - WARNING - cache.manager - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:27:54,041 - INFO - cache.manager - Order #3931 created successfully
+2026-06-30 08:27:54,523 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 364ms
+2026-06-30 08:27:55,256 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:27:57,763 - INFO - db.pool - Scheduled job 'cleanup' completed in 286ms
+2026-06-30 08:27:59,501 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:28:00,427 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 497ms
+2026-06-30 08:28:02,103 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 08:28:04,273 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:28:05,231 - INFO - db.pool - Scheduled job 'cleanup' completed in 400ms
+2026-06-30 08:28:07,375 - INFO - payment.gateway - Order #2544 created successfully
+2026-06-30 08:28:07,991 - INFO - db.pool - Order #4817 created successfully
+2026-06-30 08:28:09,678 - INFO - db.pool - Order #2264 created successfully
+2026-06-30 08:28:10,436 - INFO - cache.manager - User login successful
+2026-06-30 08:28:13,681 - ERROR - db.pool - NullPointerException in OrderService.process()
+2026-06-30 08:28:15,509 - INFO - cache.manager - User login successful
+2026-06-30 08:28:18,155 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:28:20,416 - INFO - order.service - Scheduled job 'cleanup' completed in 362ms
+2026-06-30 08:28:23,225 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:28:23,643 - INFO - order.service - Scheduled job 'cleanup' completed in 80ms
+2026-06-30 08:28:25,642 - INFO - db.pool - User login successful
+2026-06-30 08:28:27,747 - INFO - cache.manager - Order #3209 created successfully
+2026-06-30 08:28:29,416 - INFO - order.service - Order #9589 created successfully
+2026-06-30 08:28:32,647 - INFO - payment.gateway - User login successful
+2026-06-30 08:28:34,123 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:28:37,325 - INFO - order.service - Scheduled job 'cleanup' completed in 324ms
+2026-06-30 08:28:41,160 - INFO - auth.service - Order #7124 created successfully
+2026-06-30 08:28:41,433 - INFO - db.pool - Order #5713 created successfully
+2026-06-30 08:28:41,938 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:28:42,855 - INFO - cache.manager - Scheduled job 'cleanup' completed in 252ms
+2026-06-30 08:28:43,483 - INFO - cache.manager - User login successful
+2026-06-30 08:28:44,230 - ERROR - cache.manager - Failed to authenticate user: invalid token
+2026-06-30 08:28:46,184 - INFO - db.pool - User login successful
+2026-06-30 08:28:49,973 - INFO - payment.gateway - User login successful
+2026-06-30 08:28:51,582 - INFO - cache.manager - User login successful
+2026-06-30 08:28:52,395 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:28:52,533 - ERROR - db.pool - Unable to write to disk: no space left on device
+2026-06-30 08:28:54,194 - INFO - db.pool - User login successful
+2026-06-30 08:28:55,482 - INFO - db.pool - Scheduled job 'cleanup' completed in 325ms
+2026-06-30 08:28:59,179 - INFO - order.service - User login successful
+2026-06-30 08:29:00,838 - INFO - cache.manager - User login successful
+2026-06-30 08:29:03,699 - INFO - db.pool - Order #3502 created successfully
+2026-06-30 08:29:05,097 - INFO - order.service - Order #4387 created successfully
+2026-06-30 08:29:07,948 - INFO - cache.manager - Order #6062 created successfully
+2026-06-30 08:29:09,759 - INFO - auth.service - Order #3589 created successfully
+2026-06-30 08:29:13,694 - INFO - order.service - Order #6203 created successfully
+2026-06-30 08:29:16,879 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:29:20,294 - INFO - order.service - Scheduled job 'cleanup' completed in 403ms
+2026-06-30 08:29:21,100 - ERROR - cache.manager - Unable to write to disk: no space left on device
+2026-06-30 08:29:23,472 - INFO - auth.service - Order #4783 created successfully
+2026-06-30 08:29:26,340 - INFO - cache.manager - Order #9230 created successfully
+2026-06-30 08:29:29,050 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:29:30,026 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 08:29:30,987 - INFO - order.service - Order #4351 created successfully
+2026-06-30 08:29:32,836 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:29:34,637 - INFO - db.pool - User login successful
+2026-06-30 08:29:38,533 - INFO - payment.gateway - User login successful
+2026-06-30 08:29:42,178 - ERROR - cache.manager - Failed to authenticate user: invalid token
+2026-06-30 08:29:45,239 - ERROR - cache.manager - Payment gateway returned status 503
+2026-06-30 08:29:49,231 - ERROR - payment.gateway - NullPointerException in OrderService.process()
+2026-06-30 08:29:50,528 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 90ms
+2026-06-30 08:29:54,342 - ERROR - order.service - Unable to write to disk: no space left on device
+2026-06-30 08:29:57,038 - INFO - cache.manager - User login successful
+2026-06-30 08:29:59,939 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:30:01,847 - INFO - db.pool - Order #8449 created successfully
+2026-06-30 08:30:04,553 - INFO - auth.service - Order #3024 created successfully
+2026-06-30 08:30:07,200 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:30:08,808 - ERROR - db.pool - Failed to authenticate user: invalid token
+2026-06-30 08:30:11,559 - INFO - auth.service - Order #3369 created successfully
+2026-06-30 08:30:12,876 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:30:13,464 - INFO - payment.gateway - User login successful
+2026-06-30 08:30:15,556 - INFO - order.service - User login successful
+2026-06-30 08:30:17,554 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:30:21,217 - INFO - order.service - Order #1801 created successfully
+2026-06-30 08:30:22,696 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:30:23,968 - INFO - payment.gateway - User login successful
+2026-06-30 08:30:24,678 - INFO - cache.manager - Order #8460 created successfully
+2026-06-30 08:30:24,874 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:30:26,476 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:30:29,371 - INFO - cache.manager - Scheduled job 'cleanup' completed in 216ms
+2026-06-30 08:30:30,277 - INFO - payment.gateway - User login successful
+2026-06-30 08:30:32,804 - INFO - db.pool - Scheduled job 'cleanup' completed in 316ms
+2026-06-30 08:30:35,209 - INFO - cache.manager - Scheduled job 'cleanup' completed in 319ms
+2026-06-30 08:30:38,245 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:30:39,484 - INFO - payment.gateway - User login successful
+2026-06-30 08:30:40,017 - INFO - auth.service - Order #7793 created successfully
+2026-06-30 08:30:42,362 - INFO - order.service - Order #1185 created successfully
+2026-06-30 08:30:43,454 - INFO - cache.manager - Scheduled job 'cleanup' completed in 264ms
+2026-06-30 08:30:43,529 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:30:45,909 - INFO - db.pool - User login successful
+2026-06-30 08:30:49,736 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:30:52,355 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 406ms
+2026-06-30 08:30:52,634 - INFO - cache.manager - Scheduled job 'cleanup' completed in 289ms
+2026-06-30 08:30:55,049 - INFO - db.pool - Scheduled job 'cleanup' completed in 81ms
+2026-06-30 08:30:56,488 - INFO - cache.manager - Order #7382 created successfully
+2026-06-30 08:30:59,742 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 144ms
+2026-06-30 08:31:03,384 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:31:03,893 - INFO - auth.service - User login successful
+2026-06-30 08:31:04,045 - INFO - payment.gateway - Order #4116 created successfully
+2026-06-30 08:31:06,239 - INFO - auth.service - Scheduled job 'cleanup' completed in 398ms
+2026-06-30 08:31:10,131 - INFO - auth.service - Order #4361 created successfully
+2026-06-30 08:31:13,104 - INFO - auth.service - User login successful
+2026-06-30 08:31:15,588 - INFO - auth.service - Scheduled job 'cleanup' completed in 460ms
+2026-06-30 08:31:18,776 - INFO - db.pool - Scheduled job 'cleanup' completed in 300ms
+2026-06-30 08:31:19,685 - INFO - cache.manager - Order #5695 created successfully
+2026-06-30 08:31:21,541 - INFO - db.pool - Scheduled job 'cleanup' completed in 85ms
+2026-06-30 08:31:25,516 - INFO - db.pool - User login successful
+2026-06-30 08:31:26,676 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:31:27,017 - INFO - auth.service - Scheduled job 'cleanup' completed in 232ms
+2026-06-30 08:31:28,995 - INFO - auth.service - User login successful
+2026-06-30 08:31:30,650 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:31:32,061 - INFO - order.service - User login successful
+2026-06-30 08:31:35,397 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:31:38,356 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:31:42,074 - INFO - db.pool - Scheduled job 'cleanup' completed in 98ms
+2026-06-30 08:31:45,738 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:31:47,748 - INFO - db.pool - Order #5624 created successfully
+2026-06-30 08:31:48,319 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:31:51,614 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:31:52,662 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:31:55,554 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:31:58,346 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 08:32:00,837 - INFO - db.pool - User login successful
+2026-06-30 08:32:01,172 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:32:04,568 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:32:06,473 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:32:07,819 - INFO - db.pool - Scheduled job 'cleanup' completed in 372ms
+2026-06-30 08:32:10,255 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 08:32:13,796 - INFO - auth.service - Scheduled job 'cleanup' completed in 500ms
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:32:16,139 - INFO - db.pool - Scheduled job 'cleanup' completed in 445ms
+2026-06-30 08:32:17,152 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:32:18,984 - INFO - order.service - Order #8780 created successfully
+2026-06-30 08:32:22,488 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:32:22,831 - INFO - payment.gateway - Order #8974 created successfully
+2026-06-30 08:32:23,437 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:32:26,335 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:32:29,744 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 100ms
+2026-06-30 08:32:32,161 - INFO - payment.gateway - Order #9220 created successfully
+2026-06-30 08:32:34,571 - INFO - db.pool - User login successful
+2026-06-30 08:32:36,593 - INFO - cache.manager - User login successful
+2026-06-30 08:32:39,717 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:32:40,129 - INFO - cache.manager - User login successful
+2026-06-30 08:32:40,395 - INFO - cache.manager - User login successful
+2026-06-30 08:32:42,795 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:32:42,989 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 36ms
+2026-06-30 08:32:45,385 - ERROR - cache.manager - NullPointerException in OrderService.process()
+2026-06-30 08:32:47,420 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:32:49,992 - INFO - auth.service - Scheduled job 'cleanup' completed in 384ms
+2026-06-30 08:32:53,769 - INFO - order.service - Order #8317 created successfully
+2026-06-30 08:32:56,689 - INFO - auth.service - Order #9640 created successfully
+2026-06-30 08:32:57,084 - INFO - payment.gateway - Order #9125 created successfully
+2026-06-30 08:32:58,108 - INFO - db.pool - Order #4454 created successfully
+2026-06-30 08:32:59,240 - INFO - payment.gateway - User login successful
+2026-06-30 08:33:00,524 - INFO - payment.gateway - Order #7222 created successfully
+2026-06-30 08:33:01,168 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:33:02,511 - INFO - cache.manager - User login successful
+2026-06-30 08:33:06,477 - INFO - db.pool - Scheduled job 'cleanup' completed in 143ms
+2026-06-30 08:33:07,572 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:33:10,033 - INFO - cache.manager - Scheduled job 'cleanup' completed in 165ms
+2026-06-30 08:33:10,117 - INFO - cache.manager - User login successful
+2026-06-30 08:33:11,993 - INFO - auth.service - Scheduled job 'cleanup' completed in 103ms
+2026-06-30 08:33:12,419 - ERROR - order.service - Unable to write to disk: no space left on device
+2026-06-30 08:33:15,082 - WARNING - auth.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:33:15,664 - INFO - order.service - Order #2816 created successfully
+2026-06-30 08:33:17,626 - INFO - db.pool - User login successful
+2026-06-30 08:33:20,511 - INFO - auth.service - Scheduled job 'cleanup' completed in 87ms
+2026-06-30 08:33:20,816 - INFO - db.pool - Scheduled job 'cleanup' completed in 137ms
+2026-06-30 08:33:21,150 - INFO - payment.gateway - Order #7432 created successfully
+2026-06-30 08:33:23,414 - INFO - payment.gateway - Order #2740 created successfully
+2026-06-30 08:33:23,887 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:33:27,120 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:33:29,892 - INFO - payment.gateway - Order #6403 created successfully
+2026-06-30 08:33:32,053 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:33:35,301 - INFO - auth.service - User login successful
+2026-06-30 08:33:38,174 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:33:39,694 - INFO - auth.service - Scheduled job 'cleanup' completed in 33ms
+2026-06-30 08:33:43,239 - INFO - db.pool - User login successful
+2026-06-30 08:33:44,012 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:33:46,645 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:33:47,268 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:33:48,910 - ERROR - db.pool - Unable to write to disk: no space left on device
+2026-06-30 08:33:52,377 - INFO - auth.service - User login successful
+2026-06-30 08:33:55,380 - ERROR - order.service - Database connection timeout after 30000ms
+2026-06-30 08:33:58,163 - INFO - auth.service - Order #4817 created successfully
+2026-06-30 08:33:58,792 - INFO - cache.manager - User login successful
+2026-06-30 08:34:01,714 - INFO - auth.service - User login successful
+2026-06-30 08:34:05,125 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:34:08,523 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:34:09,476 - ERROR - payment.gateway - Failed to authenticate user: invalid token
+2026-06-30 08:34:12,949 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:34:14,316 - INFO - order.service - Order #1746 created successfully
+2026-06-30 08:34:14,860 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:34:16,706 - INFO - cache.manager - User login successful
+2026-06-30 08:34:17,402 - ERROR - auth.service - Payment gateway returned status 503
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:34:18,186 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 360ms
+2026-06-30 08:34:19,080 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:34:20,109 - INFO - payment.gateway - User login successful
+2026-06-30 08:34:20,519 - INFO - auth.service - Scheduled job 'cleanup' completed in 219ms
+2026-06-30 08:34:21,355 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:34:24,522 - INFO - order.service - Order #8605 created successfully
+2026-06-30 08:34:25,365 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:34:26,069 - INFO - db.pool - User login successful
+2026-06-30 08:34:27,899 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:34:28,669 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:34:29,009 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:34:32,738 - INFO - auth.service - User login successful
+2026-06-30 08:34:34,477 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:34:34,749 - INFO - cache.manager - Order #4541 created successfully
+2026-06-30 08:34:36,385 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:34:37,263 - INFO - order.service - User login successful
+2026-06-30 08:34:39,219 - INFO - db.pool - Order #6629 created successfully
+2026-06-30 08:34:42,502 - INFO - payment.gateway - Order #4763 created successfully
+2026-06-30 08:34:44,555 - INFO - payment.gateway - Order #8757 created successfully
+2026-06-30 08:34:47,595 - INFO - payment.gateway - Order #5060 created successfully
+2026-06-30 08:34:51,297 - INFO - auth.service - Order #1083 created successfully
+2026-06-30 08:34:53,274 - INFO - payment.gateway - User login successful
+2026-06-30 08:34:56,592 - INFO - order.service - User login successful
+2026-06-30 08:34:59,726 - ERROR - order.service - Payment gateway returned status 503
+2026-06-30 08:35:00,987 - INFO - db.pool - User login successful
+2026-06-30 08:35:02,918 - INFO - order.service - User login successful
+2026-06-30 08:35:04,628 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:35:04,683 - INFO - db.pool - User login successful
+2026-06-30 08:35:05,947 - INFO - order.service - Scheduled job 'cleanup' completed in 299ms
+2026-06-30 08:35:06,328 - INFO - db.pool - Scheduled job 'cleanup' completed in 268ms
+2026-06-30 08:35:06,832 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:35:09,170 - INFO - order.service - Order #3267 created successfully
+2026-06-30 08:35:11,878 - INFO - db.pool - Order #4693 created successfully
+2026-06-30 08:35:13,990 - INFO - db.pool - Scheduled job 'cleanup' completed in 37ms
+2026-06-30 08:35:16,031 - INFO - cache.manager - User login successful
+2026-06-30 08:35:18,263 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:35:21,933 - INFO - order.service - User login successful
+2026-06-30 08:35:25,901 - ERROR - db.pool - Failed to authenticate user: invalid token
+2026-06-30 08:35:26,557 - INFO - auth.service - Order #9530 created successfully
+2026-06-30 08:35:29,402 - INFO - payment.gateway - Order #8764 created successfully
+2026-06-30 08:35:32,092 - ERROR - auth.service - Failed to authenticate user: invalid token
+2026-06-30 08:35:35,426 - INFO - db.pool - Scheduled job 'cleanup' completed in 301ms
+2026-06-30 08:35:38,698 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:35:41,981 - INFO - db.pool - Scheduled job 'cleanup' completed in 252ms
+2026-06-30 08:35:45,183 - INFO - payment.gateway - Order #6785 created successfully
+2026-06-30 08:35:47,766 - INFO - order.service - Scheduled job 'cleanup' completed in 94ms
+2026-06-30 08:35:48,294 - ERROR - cache.manager - NullPointerException in OrderService.process()
+2026-06-30 08:35:49,410 - INFO - db.pool - Order #1568 created successfully
+2026-06-30 08:35:50,065 - INFO - auth.service - Order #9743 created successfully
+2026-06-30 08:35:51,772 - INFO - db.pool - Order #8504 created successfully
+2026-06-30 08:35:54,846 - INFO - db.pool - Scheduled job 'cleanup' completed in 247ms
+2026-06-30 08:35:57,985 - INFO - auth.service - Order #8243 created successfully
+2026-06-30 08:36:01,722 - ERROR - auth.service - Unable to write to disk: no space left on device
+2026-06-30 08:36:03,417 - INFO - auth.service - Order #8306 created successfully
+2026-06-30 08:36:05,957 - INFO - auth.service - Order #5553 created successfully
+2026-06-30 08:36:09,486 - INFO - order.service - User login successful
+2026-06-30 08:36:12,006 - INFO - order.service - User login successful
+2026-06-30 08:36:13,807 - INFO - db.pool - Scheduled job 'cleanup' completed in 150ms
+2026-06-30 08:36:15,682 - INFO - payment.gateway - User login successful
+2026-06-30 08:36:17,434 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 417ms
+2026-06-30 08:36:19,180 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:36:21,174 - INFO - cache.manager - Scheduled job 'cleanup' completed in 482ms
+2026-06-30 08:36:21,586 - ERROR - payment.gateway - NullPointerException in OrderService.process()
+2026-06-30 08:36:23,528 - INFO - payment.gateway - Order #4264 created successfully
+2026-06-30 08:36:25,587 - ERROR - cache.manager - NullPointerException in OrderService.process()
+2026-06-30 08:36:27,927 - INFO - auth.service - Order #1439 created successfully
+2026-06-30 08:36:29,206 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:36:31,270 - INFO - db.pool - Order #1466 created successfully
+2026-06-30 08:36:31,593 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 294ms
+2026-06-30 08:36:34,215 - INFO - cache.manager - User login successful
+2026-06-30 08:36:35,328 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:36:38,975 - INFO - db.pool - Scheduled job 'cleanup' completed in 32ms
+2026-06-30 08:36:41,631 - INFO - db.pool - Scheduled job 'cleanup' completed in 153ms
+2026-06-30 08:36:45,516 - ERROR - order.service - Failed to authenticate user: invalid token
+2026-06-30 08:36:48,018 - INFO - db.pool - Scheduled job 'cleanup' completed in 428ms
+2026-06-30 08:36:50,926 - INFO - db.pool - User login successful
+2026-06-30 08:36:51,028 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:36:52,765 - INFO - order.service - Order #2678 created successfully
+2026-06-30 08:36:56,221 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:36:56,583 - WARNING - auth.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:36:57,909 - INFO - cache.manager - Order #8240 created successfully
+2026-06-30 08:36:59,360 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:36:59,895 - INFO - order.service - Order #4712 created successfully
+2026-06-30 08:37:00,266 - INFO - payment.gateway - User login successful
+2026-06-30 08:37:00,490 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:37:02,461 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:37:05,245 - ERROR - auth.service - Database connection timeout after 30000ms
+2026-06-30 08:37:06,136 - INFO - db.pool - Order #4027 created successfully
+2026-06-30 08:37:06,782 - INFO - order.service - Scheduled job 'cleanup' completed in 185ms
+2026-06-30 08:37:10,030 - INFO - auth.service - Order #9272 created successfully
+2026-06-30 08:37:12,448 - INFO - db.pool - Order #4138 created successfully
+2026-06-30 08:37:15,586 - INFO - cache.manager - User login successful
+2026-06-30 08:37:17,580 - INFO - auth.service - Order #8203 created successfully
+2026-06-30 08:37:19,083 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:37:22,251 - INFO - cache.manager - User login successful
+2026-06-30 08:37:25,423 - INFO - db.pool - Scheduled job 'cleanup' completed in 47ms
+2026-06-30 08:37:27,049 - INFO - cache.manager - Scheduled job 'cleanup' completed in 120ms
+2026-06-30 08:37:30,602 - INFO - db.pool - User login successful
+2026-06-30 08:37:33,413 - INFO - cache.manager - User login successful
+2026-06-30 08:37:33,811 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:37:34,277 - INFO - order.service - Order #2060 created successfully
+2026-06-30 08:37:36,763 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:37:37,953 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 187ms
+2026-06-30 08:37:41,894 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:37:42,386 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:37:46,296 - WARNING - auth.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:37:48,386 - INFO - db.pool - Order #7269 created successfully
+2026-06-30 08:37:50,983 - INFO - payment.gateway - User login successful
+2026-06-30 08:37:51,860 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:37:55,225 - INFO - auth.service - User login successful
+2026-06-30 08:37:56,563 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:37:59,313 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 256ms
+2026-06-30 08:38:02,294 - INFO - cache.manager - User login successful
+2026-06-30 08:38:04,687 - INFO - payment.gateway - Order #9301 created successfully
+2026-06-30 08:38:07,157 - INFO - auth.service - Scheduled job 'cleanup' completed in 169ms
+2026-06-30 08:38:07,391 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:38:09,832 - ERROR - payment.gateway - NullPointerException in OrderService.process()
+2026-06-30 08:38:11,295 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:13,999 - INFO - db.pool - User login successful
+2026-06-30 08:38:14,744 - ERROR - auth.service - NullPointerException in OrderService.process()
+2026-06-30 08:38:18,330 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:19,676 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:20,135 - INFO - cache.manager - Order #6504 created successfully
+2026-06-30 08:38:22,918 - INFO - order.service - Scheduled job 'cleanup' completed in 228ms
+2026-06-30 08:38:26,438 - INFO - db.pool - User login successful
+2026-06-30 08:38:27,705 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:30,123 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:38:33,454 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:34,740 - INFO - cache.manager - Scheduled job 'cleanup' completed in 344ms
+2026-06-30 08:38:36,487 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:38,651 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:41,313 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:41,968 - INFO - db.pool - Scheduled job 'cleanup' completed in 215ms
+2026-06-30 08:38:45,750 - ERROR - payment.gateway - Failed to authenticate user: invalid token
+2026-06-30 08:38:46,975 - INFO - order.service - Scheduled job 'cleanup' completed in 212ms
+2026-06-30 08:38:47,811 - ERROR - payment.gateway - NullPointerException in OrderService.process()
+2026-06-30 08:38:49,647 - INFO - db.pool - User login successful
+2026-06-30 08:38:50,755 - INFO - auth.service - Scheduled job 'cleanup' completed in 334ms
+2026-06-30 08:38:52,795 - INFO - cache.manager - User login successful
+2026-06-30 08:38:53,105 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:38:56,594 - INFO - cache.manager - Order #4867 created successfully
+2026-06-30 08:39:00,465 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:39:01,490 - INFO - cache.manager - Scheduled job 'cleanup' completed in 431ms
+2026-06-30 08:39:04,840 - INFO - order.service - Order #7928 created successfully
+2026-06-30 08:39:05,766 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:39:08,001 - INFO - payment.gateway - User login successful
+2026-06-30 08:39:09,060 - INFO - db.pool - Order #6947 created successfully
+2026-06-30 08:39:09,196 - INFO - order.service - User login successful
+2026-06-30 08:39:10,821 - INFO - order.service - Scheduled job 'cleanup' completed in 278ms
+2026-06-30 08:39:12,462 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:39:16,347 - INFO - order.service - Order #5872 created successfully
+2026-06-30 08:39:18,983 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:39:22,885 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:39:26,294 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:39:27,785 - INFO - auth.service - Scheduled job 'cleanup' completed in 360ms
+2026-06-30 08:39:30,462 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:39:31,763 - INFO - order.service - User login successful
+2026-06-30 08:39:34,957 - INFO - db.pool - Order #7722 created successfully
+2026-06-30 08:39:38,584 - INFO - cache.manager - Scheduled job 'cleanup' completed in 356ms
+2026-06-30 08:39:41,908 - INFO - order.service - User login successful
+2026-06-30 08:39:43,503 - INFO - auth.service - Order #1339 created successfully
+2026-06-30 08:39:46,203 - INFO - order.service - Order #2457 created successfully
+2026-06-30 08:39:49,742 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:39:50,857 - WARNING - order.service - Retry attempt 2/3 for external service call
+2026-06-30 08:39:51,387 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 08:39:55,239 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:39:58,819 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 387ms
+2026-06-30 08:40:00,635 - INFO - order.service - Order #5636 created successfully
+2026-06-30 08:40:02,358 - INFO - order.service - User login successful
+2026-06-30 08:40:06,124 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:07,498 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:10,563 - INFO - auth.service - User login successful
+2026-06-30 08:40:14,426 - INFO - db.pool - Scheduled job 'cleanup' completed in 7ms
+2026-06-30 08:40:16,036 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:16,820 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:18,169 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:18,742 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 479ms
+2026-06-30 08:40:22,383 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 165ms
+2026-06-30 08:40:23,725 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:24,383 - ERROR - auth.service - Failed to authenticate user: invalid token
+2026-06-30 08:40:25,102 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:26,612 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:30,212 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:40:31,425 - WARNING - cache.manager - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:40:33,782 - INFO - cache.manager - Order #1067 created successfully
+2026-06-30 08:40:37,602 - ERROR - auth.service - Payment gateway returned status 503
+2026-06-30 08:40:37,758 - INFO - cache.manager - User login successful
+2026-06-30 08:40:38,242 - INFO - payment.gateway - Order #1473 created successfully
+2026-06-30 08:40:40,993 - INFO - auth.service - Scheduled job 'cleanup' completed in 173ms
+2026-06-30 08:40:44,937 - INFO - auth.service - Order #4463 created successfully
+2026-06-30 08:40:46,145 - INFO - cache.manager - User login successful
+2026-06-30 08:40:47,828 - INFO - auth.service - Order #7535 created successfully
+2026-06-30 08:40:48,545 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:40:50,605 - INFO - auth.service - Scheduled job 'cleanup' completed in 188ms
+2026-06-30 08:40:52,754 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:40:55,110 - INFO - db.pool - User login successful
+2026-06-30 08:40:56,938 - INFO - db.pool - User login successful
+2026-06-30 08:40:59,758 - INFO - cache.manager - Order #9115 created successfully
+2026-06-30 08:41:01,725 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:03,005 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:06,812 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:41:07,249 - INFO - cache.manager - Scheduled job 'cleanup' completed in 135ms
+2026-06-30 08:41:09,361 - ERROR - order.service - Payment gateway returned status 503
+2026-06-30 08:41:12,863 - INFO - db.pool - User login successful
+2026-06-30 08:41:15,878 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:16,248 - INFO - cache.manager - Scheduled job 'cleanup' completed in 227ms
+2026-06-30 08:41:17,915 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:41:19,624 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:22,433 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:23,264 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:41:24,171 - INFO - cache.manager - Order #4961 created successfully
+2026-06-30 08:41:25,453 - INFO - auth.service - Order #8765 created successfully
+2026-06-30 08:41:29,199 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:41:32,770 - INFO - cache.manager - Order #4298 created successfully
+2026-06-30 08:41:34,424 - ERROR - auth.service - Database connection timeout after 30000ms
+2026-06-30 08:41:37,394 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:39,714 - INFO - payment.gateway - User login successful
+2026-06-30 08:41:42,732 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:44,510 - INFO - payment.gateway - User login successful
+2026-06-30 08:41:45,038 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 362ms
+2026-06-30 08:41:46,267 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:48,724 - INFO - db.pool - Scheduled job 'cleanup' completed in 72ms
+2026-06-30 08:41:50,372 - INFO - order.service - Scheduled job 'cleanup' completed in 414ms
+2026-06-30 08:41:51,578 - INFO - order.service - User login successful
+2026-06-30 08:41:54,109 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:41:54,351 - INFO - order.service - Scheduled job 'cleanup' completed in 187ms
+2026-06-30 08:41:57,921 - INFO - payment.gateway - User login successful
+2026-06-30 08:41:58,899 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:42:00,342 - INFO - order.service - User login successful
+2026-06-30 08:42:03,970 - INFO - payment.gateway - User login successful
+2026-06-30 08:42:07,963 - INFO - cache.manager - User login successful
+2026-06-30 08:42:11,528 - INFO - order.service - User login successful
+2026-06-30 08:42:15,145 - INFO - db.pool - Scheduled job 'cleanup' completed in 377ms
+2026-06-30 08:42:18,316 - INFO - db.pool - User login successful
+2026-06-30 08:42:18,930 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:42:22,130 - INFO - db.pool - Order #8760 created successfully
+2026-06-30 08:42:22,529 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:42:25,665 - INFO - payment.gateway - Order #3260 created successfully
+2026-06-30 08:42:27,391 - INFO - order.service - Scheduled job 'cleanup' completed in 231ms
+2026-06-30 08:42:30,380 - INFO - db.pool - User login successful
+2026-06-30 08:42:33,593 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:42:36,347 - INFO - cache.manager - Order #1947 created successfully
+2026-06-30 08:42:38,114 - INFO - db.pool - Scheduled job 'cleanup' completed in 470ms
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:42:39,309 - INFO - order.service - Order #7618 created successfully
+2026-06-30 08:42:41,916 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:42:45,574 - INFO - payment.gateway - User login successful
+2026-06-30 08:42:48,655 - INFO - cache.manager - Scheduled job 'cleanup' completed in 52ms
+2026-06-30 08:42:50,840 - INFO - cache.manager - Order #1383 created successfully
+2026-06-30 08:42:51,878 - INFO - auth.service - Scheduled job 'cleanup' completed in 263ms
+2026-06-30 08:42:55,375 - INFO - auth.service - Scheduled job 'cleanup' completed in 29ms
+2026-06-30 08:42:57,769 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:01,482 - INFO - db.pool - Order #6739 created successfully
+2026-06-30 08:43:04,870 - INFO - order.service - Order #7187 created successfully
+2026-06-30 08:43:07,035 - INFO - order.service - Scheduled job 'cleanup' completed in 55ms
+2026-06-30 08:43:10,478 - INFO - order.service - User login successful
+2026-06-30 08:43:12,355 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 08:43:14,530 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 330ms
+2026-06-30 08:43:17,402 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:17,972 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:18,505 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:20,067 - INFO - auth.service - User login successful
+2026-06-30 08:43:21,303 - ERROR - auth.service - Failed to authenticate user: invalid token
+2026-06-30 08:43:22,886 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:25,351 - INFO - order.service - Scheduled job 'cleanup' completed in 115ms
+2026-06-30 08:43:27,403 - ERROR - db.pool - Unable to write to disk: no space left on device
+2026-06-30 08:43:27,636 - INFO - db.pool - Scheduled job 'cleanup' completed in 465ms
+2026-06-30 08:43:29,632 - INFO - payment.gateway - Order #3269 created successfully
+2026-06-30 08:43:32,414 - INFO - cache.manager - Scheduled job 'cleanup' completed in 414ms
+2026-06-30 08:43:34,141 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:37,836 - INFO - order.service - Scheduled job 'cleanup' completed in 448ms
+2026-06-30 08:43:40,228 - INFO - cache.manager - Scheduled job 'cleanup' completed in 334ms
+2026-06-30 08:43:44,190 - INFO - payment.gateway - User login successful
+2026-06-30 08:43:44,316 - WARNING - auth.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:43:45,208 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:46,903 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:47,051 - INFO - auth.service - Scheduled job 'cleanup' completed in 136ms
+2026-06-30 08:43:47,507 - INFO - db.pool - Scheduled job 'cleanup' completed in 98ms
+2026-06-30 08:43:48,188 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:48,981 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 08:43:50,341 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:43:53,781 - INFO - cache.manager - User login successful
+2026-06-30 08:43:55,850 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:58,165 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:58,291 - INFO - cache.manager - User login successful
+2026-06-30 08:43:58,855 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:43:59,488 - INFO - payment.gateway - Order #5016 created successfully
+2026-06-30 08:44:01,811 - INFO - cache.manager - User login successful
+2026-06-30 08:44:02,546 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:44:06,034 - INFO - cache.manager - Scheduled job 'cleanup' completed in 304ms
+2026-06-30 08:44:06,745 - INFO - payment.gateway - User login successful
+2026-06-30 08:44:10,196 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:44:12,313 - INFO - db.pool - Scheduled job 'cleanup' completed in 330ms
+2026-06-30 08:44:15,261 - INFO - order.service - Order #6269 created successfully
+2026-06-30 08:44:17,766 - INFO - payment.gateway - Order #1033 created successfully
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:44:17,855 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:44:21,129 - INFO - payment.gateway - User login successful
+2026-06-30 08:44:22,624 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:44:25,999 - INFO - db.pool - User login successful
+2026-06-30 08:44:27,869 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 08:44:30,823 - INFO - order.service - User login successful
+2026-06-30 08:44:32,895 - INFO - cache.manager - User login successful
+2026-06-30 08:44:33,748 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:44:35,821 - WARNING - cache.manager - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:44:38,340 - INFO - auth.service - User login successful
+2026-06-30 08:44:42,213 - INFO - db.pool - Order #9570 created successfully
+2026-06-30 08:44:45,040 - ERROR - cache.manager - Unable to write to disk: no space left on device
+2026-06-30 08:44:47,384 - INFO - auth.service - User login successful
+2026-06-30 08:44:48,757 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:44:50,287 - INFO - db.pool - User login successful
+2026-06-30 08:44:52,517 - INFO - db.pool - User login successful
+2026-06-30 08:44:54,909 - INFO - auth.service - Order #7943 created successfully
+2026-06-30 08:44:55,765 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:44:56,211 - ERROR - auth.service - Payment gateway returned status 503
+2026-06-30 08:44:58,826 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 60ms
+2026-06-30 08:45:00,271 - INFO - order.service - Scheduled job 'cleanup' completed in 411ms
+2026-06-30 08:45:03,498 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:45:03,898 - INFO - auth.service - User login successful
+2026-06-30 08:45:04,201 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:45:04,520 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:45:08,051 - INFO - cache.manager - User login successful
+2026-06-30 08:45:10,656 - ERROR - payment.gateway - Payment gateway returned status 503
+2026-06-30 08:45:14,310 - INFO - auth.service - User login successful
+2026-06-30 08:45:15,704 - INFO - cache.manager - User login successful
+2026-06-30 08:45:18,182 - INFO - cache.manager - Order #3064 created successfully
+2026-06-30 08:45:19,956 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:45:20,253 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 08:45:23,392 - INFO - db.pool - Order #3415 created successfully
+2026-06-30 08:45:24,634 - INFO - order.service - User login successful
+2026-06-30 08:45:26,761 - INFO - order.service - User login successful
+2026-06-30 08:45:29,434 - INFO - payment.gateway - User login successful
+2026-06-30 08:45:31,398 - INFO - db.pool - Scheduled job 'cleanup' completed in 320ms
+2026-06-30 08:45:32,112 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:45:32,177 - INFO - order.service - Order #8643 created successfully
+2026-06-30 08:45:35,235 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 110ms
+2026-06-30 08:45:35,312 - INFO - cache.manager - User login successful
+2026-06-30 08:45:36,552 - INFO - order.service - Scheduled job 'cleanup' completed in 20ms
+2026-06-30 08:45:37,315 - INFO - cache.manager - Scheduled job 'cleanup' completed in 178ms
+2026-06-30 08:45:38,167 - ERROR - auth.service - NullPointerException in OrderService.process()
+2026-06-30 08:45:40,991 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:45:42,290 - INFO - order.service - Scheduled job 'cleanup' completed in 343ms
+2026-06-30 08:45:45,612 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:45:46,197 - INFO - db.pool - Order #9725 created successfully
+2026-06-30 08:45:48,006 - INFO - cache.manager - Order #1756 created successfully
+2026-06-30 08:45:51,555 - INFO - auth.service - Order #6368 created successfully
+2026-06-30 08:45:52,752 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:45:56,041 - INFO - payment.gateway - User login successful
+2026-06-30 08:45:58,733 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 270ms
+2026-06-30 08:46:01,701 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:04,364 - INFO - order.service - User login successful
+2026-06-30 08:46:05,374 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 460ms
+2026-06-30 08:46:09,255 - INFO - auth.service - Scheduled job 'cleanup' completed in 73ms
+2026-06-30 08:46:11,430 - INFO - cache.manager - User login successful
+2026-06-30 08:46:13,327 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:14,943 - ERROR - order.service - Payment gateway returned status 503
+2026-06-30 08:46:15,303 - INFO - cache.manager - User login successful
+2026-06-30 08:46:17,989 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:46:18,331 - INFO - db.pool - Order #6468 created successfully
+2026-06-30 08:46:21,433 - INFO - cache.manager - Scheduled job 'cleanup' completed in 366ms
+2026-06-30 08:46:24,985 - INFO - db.pool - Scheduled job 'cleanup' completed in 399ms
+2026-06-30 08:46:26,454 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:26,552 - INFO - order.service - Order #7512 created successfully
+2026-06-30 08:46:27,461 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:28,280 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:28,453 - INFO - auth.service - Order #6006 created successfully
+2026-06-30 08:46:31,201 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 219ms
+2026-06-30 08:46:32,903 - INFO - auth.service - Scheduled job 'cleanup' completed in 305ms
+2026-06-30 08:46:33,084 - INFO - cache.manager - Order #6410 created successfully
+2026-06-30 08:46:35,484 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:37,116 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:46:39,015 - INFO - auth.service - Scheduled job 'cleanup' completed in 92ms
+2026-06-30 08:46:39,792 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 08:46:40,657 - ERROR - db.pool - Payment gateway returned status 503
+2026-06-30 08:46:41,899 - INFO - db.pool - User login successful
+2026-06-30 08:46:42,652 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:44,415 - INFO - order.service - User login successful
+2026-06-30 08:46:45,307 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:47,763 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:49,638 - ERROR - cache.manager - Payment gateway returned status 503
+2026-06-30 08:46:51,841 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:52,264 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:46:55,686 - INFO - order.service - Order #7800 created successfully
+2026-06-30 08:46:58,739 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:47:01,650 - INFO - cache.manager - Order #3587 created successfully
+2026-06-30 08:47:05,453 - ERROR - payment.gateway - Failed to authenticate user: invalid token
+2026-06-30 08:47:08,623 - INFO - auth.service - Scheduled job 'cleanup' completed in 391ms
+2026-06-30 08:47:11,865 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:47:13,808 - ERROR - payment.gateway - Payment gateway returned status 503
+2026-06-30 08:47:15,493 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:47:19,299 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 08:47:19,687 - INFO - payment.gateway - Order #8171 created successfully
+2026-06-30 08:47:23,184 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:47:24,438 - WARNING - order.service - Slow query detected: 1450ms
+2026-06-30 08:47:27,615 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:47:28,393 - INFO - payment.gateway - User login successful
+2026-06-30 08:47:31,869 - INFO - db.pool - User login successful
+2026-06-30 08:47:34,369 - ERROR - order.service - Payment gateway returned status 503
+2026-06-30 08:47:35,953 - INFO - payment.gateway - Order #2497 created successfully
+2026-06-30 08:47:36,062 - INFO - auth.service - Order #2035 created successfully
+2026-06-30 08:47:39,513 - INFO - cache.manager - Order #1721 created successfully
+2026-06-30 08:47:40,902 - INFO - cache.manager - Order #4393 created successfully
+2026-06-30 08:47:42,704 - WARNING - auth.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:47:43,465 - ERROR - auth.service - NullPointerException in OrderService.process()
+2026-06-30 08:47:45,394 - INFO - auth.service - Scheduled job 'cleanup' completed in 27ms
+2026-06-30 08:47:47,127 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:47:50,954 - INFO - auth.service - Order #5127 created successfully
+2026-06-30 08:47:53,588 - INFO - db.pool - Order #6440 created successfully
+2026-06-30 08:47:56,367 - INFO - cache.manager - Scheduled job 'cleanup' completed in 316ms
+2026-06-30 08:47:58,510 - INFO - auth.service - Order #9248 created successfully
+2026-06-30 08:48:01,084 - INFO - payment.gateway - User login successful
+2026-06-30 08:48:03,672 - ERROR - db.pool - Failed to authenticate user: invalid token
+2026-06-30 08:48:04,549 - WARNING - auth.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:48:07,569 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:48:10,842 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:48:13,893 - INFO - auth.service - Order #4372 created successfully
+2026-06-30 08:48:16,666 - INFO - db.pool - Order #7250 created successfully
+2026-06-30 08:48:19,295 - ERROR - auth.service - Payment gateway returned status 503
+2026-06-30 08:48:19,558 - INFO - auth.service - Order #4345 created successfully
+2026-06-30 08:48:21,856 - INFO - auth.service - Order #4871 created successfully
+2026-06-30 08:48:23,819 - INFO - order.service - Order #5012 created successfully
+2026-06-30 08:48:25,110 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:48:26,632 - INFO - payment.gateway - Order #8712 created successfully
+2026-06-30 08:48:29,692 - INFO - payment.gateway - Order #8897 created successfully
+2026-06-30 08:48:30,082 - INFO - cache.manager - Scheduled job 'cleanup' completed in 83ms
+2026-06-30 08:48:31,185 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 150ms
+2026-06-30 08:48:33,204 - ERROR - payment.gateway - Failed to authenticate user: invalid token
+2026-06-30 08:48:37,006 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:48:38,588 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:48:39,898 - INFO - auth.service - User login successful
+2026-06-30 08:48:40,457 - INFO - payment.gateway - Order #4182 created successfully
+2026-06-30 08:48:43,666 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 368ms
+2026-06-30 08:48:45,224 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:48:45,415 - INFO - order.service - Scheduled job 'cleanup' completed in 362ms
+2026-06-30 08:48:47,330 - INFO - cache.manager - Order #5166 created successfully
+2026-06-30 08:48:50,094 - INFO - auth.service - User login successful
+2026-06-30 08:48:53,899 - INFO - order.service - User login successful
+2026-06-30 08:48:54,628 - INFO - cache.manager - Scheduled job 'cleanup' completed in 261ms
+2026-06-30 08:48:56,245 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:48:57,705 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 481ms
+2026-06-30 08:48:57,781 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:48:59,542 - INFO - order.service - Scheduled job 'cleanup' completed in 92ms
+2026-06-30 08:49:02,475 - WARNING - order.service - Slow query detected: 1450ms
+2026-06-30 08:49:02,976 - INFO - auth.service - Order #4041 created successfully
+2026-06-30 08:49:06,340 - INFO - cache.manager - Scheduled job 'cleanup' completed in 230ms
+2026-06-30 08:49:08,996 - WARNING - auth.service - Retry attempt 2/3 for external service call
+2026-06-30 08:49:10,179 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:49:12,216 - INFO - db.pool - User login successful
+2026-06-30 08:49:12,295 - INFO - cache.manager - User login successful
+2026-06-30 08:49:13,883 - INFO - db.pool - Scheduled job 'cleanup' completed in 247ms
+2026-06-30 08:49:15,311 - INFO - order.service - Scheduled job 'cleanup' completed in 423ms
+2026-06-30 08:49:18,085 - INFO - db.pool - User login successful
+2026-06-30 08:49:18,147 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:49:20,370 - INFO - cache.manager - Order #7036 created successfully
+2026-06-30 08:49:23,982 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:49:25,507 - INFO - cache.manager - Scheduled job 'cleanup' completed in 124ms
+2026-06-30 08:49:28,584 - INFO - payment.gateway - User login successful
+2026-06-30 08:49:32,144 - INFO - cache.manager - User login successful
+2026-06-30 08:49:32,780 - INFO - auth.service - User login successful
+2026-06-30 08:49:35,586 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:49:37,610 - INFO - order.service - Order #4987 created successfully
+2026-06-30 08:49:40,362 - INFO - auth.service - User login successful
+2026-06-30 08:49:44,217 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:49:48,164 - INFO - cache.manager - User login successful
+2026-06-30 08:49:50,229 - WARNING - order.service - Retry attempt 2/3 for external service call
+2026-06-30 08:49:53,417 - INFO - payment.gateway - User login successful
+2026-06-30 08:49:56,682 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:49:57,091 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:50:00,190 - INFO - db.pool - Scheduled job 'cleanup' completed in 441ms
+2026-06-30 08:50:02,603 - INFO - cache.manager - Scheduled job 'cleanup' completed in 307ms
+2026-06-30 08:50:04,242 - INFO - order.service - Scheduled job 'cleanup' completed in 413ms
+2026-06-30 08:50:06,756 - INFO - cache.manager - User login successful
+2026-06-30 08:50:08,100 - WARNING - order.service - Retry attempt 2/3 for external service call
+2026-06-30 08:50:10,016 - WARNING - order.service - Retry attempt 2/3 for external service call
+2026-06-30 08:50:13,544 - INFO - cache.manager - User login successful
+2026-06-30 08:50:14,099 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:50:15,691 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:50:16,603 - INFO - order.service - Order #1861 created successfully
+2026-06-30 08:50:19,632 - INFO - payment.gateway - Order #1353 created successfully
+2026-06-30 08:50:22,458 - INFO - auth.service - Scheduled job 'cleanup' completed in 205ms
+2026-06-30 08:50:23,667 - INFO - auth.service - Order #9978 created successfully
+2026-06-30 08:50:26,798 - INFO - order.service - User login successful
+2026-06-30 08:50:28,657 - INFO - order.service - Scheduled job 'cleanup' completed in 112ms
+2026-06-30 08:50:29,508 - INFO - cache.manager - User login successful
+2026-06-30 08:50:32,775 - INFO - payment.gateway - Order #7169 created successfully
+2026-06-30 08:50:33,514 - INFO - order.service - User login successful
+2026-06-30 08:50:34,044 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 81ms
+2026-06-30 08:50:34,580 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:50:37,303 - INFO - payment.gateway - User login successful
+2026-06-30 08:50:40,028 - INFO - auth.service - User login successful
+2026-06-30 08:50:42,705 - INFO - cache.manager - Order #1377 created successfully
+2026-06-30 08:50:44,719 - INFO - payment.gateway - User login successful
+2026-06-30 08:50:47,647 - INFO - auth.service - Order #2629 created successfully
+2026-06-30 08:50:51,228 - INFO - auth.service - Order #7640 created successfully
+2026-06-30 08:50:54,626 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:50:58,029 - INFO - auth.service - User login successful
+2026-06-30 08:51:00,532 - INFO - db.pool - User login successful
+2026-06-30 08:51:01,109 - INFO - db.pool - Order #2438 created successfully
+2026-06-30 08:51:01,302 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:51:03,581 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:51:07,506 - INFO - order.service - Scheduled job 'cleanup' completed in 232ms
+2026-06-30 08:51:10,403 - INFO - order.service - Scheduled job 'cleanup' completed in 266ms
+2026-06-30 08:51:13,167 - INFO - order.service - Order #1601 created successfully
+2026-06-30 08:51:16,627 - INFO - db.pool - Order #4539 created successfully
+2026-06-30 08:51:19,663 - INFO - payment.gateway - User login successful
+2026-06-30 08:51:20,381 - INFO - payment.gateway - User login successful
+2026-06-30 08:51:21,017 - INFO - order.service - User login successful
+2026-06-30 08:51:23,375 - INFO - order.service - Order #7876 created successfully
+2026-06-30 08:51:26,651 - INFO - db.pool - User login successful
+2026-06-30 08:51:27,151 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:51:28,567 - INFO - auth.service - Order #4698 created successfully
+2026-06-30 08:51:29,527 - INFO - cache.manager - User login successful
+2026-06-30 08:51:30,832 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:51:34,426 - INFO - auth.service - Scheduled job 'cleanup' completed in 464ms
+2026-06-30 08:51:38,352 - INFO - cache.manager - Order #6655 created successfully
+2026-06-30 08:51:42,014 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:51:44,985 - WARNING - order.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:51:48,047 - INFO - cache.manager - Scheduled job 'cleanup' completed in 352ms
+2026-06-30 08:51:49,972 - WARNING - payment.gateway - Retry attempt 2/3 for external service call
+2026-06-30 08:51:51,151 - INFO - auth.service - Order #6000 created successfully
+2026-06-30 08:51:52,866 - INFO - order.service - User login successful
+2026-06-30 08:51:53,592 - INFO - payment.gateway - User login successful
+2026-06-30 08:51:53,685 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:51:55,844 - INFO - cache.manager - User login successful
+2026-06-30 08:51:59,299 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:52:02,375 - INFO - order.service - User login successful
+2026-06-30 08:52:06,037 - INFO - db.pool - Order #3864 created successfully
+2026-06-30 08:52:08,191 - INFO - payment.gateway - User login successful
+2026-06-30 08:52:08,704 - INFO - auth.service - Order #9832 created successfully
+2026-06-30 08:52:10,732 - INFO - cache.manager - Order #1036 created successfully
+2026-06-30 08:52:14,562 - INFO - cache.manager - User login successful
+2026-06-30 08:52:14,847 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:52:16,329 - INFO - auth.service - Order #7587 created successfully
+2026-06-30 08:52:18,394 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:52:20,440 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:52:22,023 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:52:23,869 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:52:23,942 - INFO - db.pool - Order #2813 created successfully
+2026-06-30 08:52:25,608 - INFO - order.service - Scheduled job 'cleanup' completed in 87ms
+2026-06-30 08:52:29,588 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 220ms
+2026-06-30 08:52:32,914 - INFO - payment.gateway - Order #6322 created successfully
+2026-06-30 08:52:36,746 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:52:37,312 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:52:40,761 - INFO - db.pool - User login successful
+2026-06-30 08:52:41,149 - INFO - cache.manager - Order #3498 created successfully
+2026-06-30 08:52:42,350 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 346ms
+2026-06-30 08:52:45,293 - INFO - order.service - User login successful
+2026-06-30 08:52:48,844 - INFO - order.service - Order #4758 created successfully
+2026-06-30 08:52:50,015 - INFO - cache.manager - Order #7984 created successfully
+2026-06-30 08:52:53,605 - ERROR - cache.manager - Payment gateway returned status 503
+2026-06-30 08:52:56,249 - INFO - payment.gateway - Order #6507 created successfully
+2026-06-30 08:52:58,048 - INFO - db.pool - Scheduled job 'cleanup' completed in 142ms
+2026-06-30 08:52:59,535 - INFO - auth.service - Order #6240 created successfully
+2026-06-30 08:52:59,587 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:53:00,784 - INFO - db.pool - User login successful
+2026-06-30 08:53:02,323 - INFO - auth.service - User login successful
+2026-06-30 08:53:05,528 - INFO - db.pool - Scheduled job 'cleanup' completed in 384ms
+2026-06-30 08:53:07,990 - INFO - db.pool - Scheduled job 'cleanup' completed in 337ms
+2026-06-30 08:53:09,613 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:53:12,128 - WARNING - order.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:53:15,968 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:53:19,135 - INFO - order.service - Order #1717 created successfully
+2026-06-30 08:53:22,099 - INFO - auth.service - Scheduled job 'cleanup' completed in 234ms
+2026-06-30 08:53:22,426 - INFO - db.pool - User login successful
+2026-06-30 08:53:23,004 - INFO - payment.gateway - User login successful
+2026-06-30 08:53:25,234 - INFO - cache.manager - User login successful
+2026-06-30 08:53:28,476 - INFO - auth.service - Scheduled job 'cleanup' completed in 99ms
+2026-06-30 08:53:29,418 - INFO - cache.manager - User login successful
+2026-06-30 08:53:31,618 - INFO - db.pool - Order #5855 created successfully
+2026-06-30 08:53:32,368 - INFO - order.service - Order #5781 created successfully
+2026-06-30 08:53:33,555 - INFO - order.service - Scheduled job 'cleanup' completed in 333ms
+2026-06-30 08:53:34,465 - INFO - cache.manager - User login successful
+2026-06-30 08:53:35,844 - WARNING - order.service - Retry attempt 2/3 for external service call
+2026-06-30 08:53:38,398 - INFO - db.pool - User login successful
+2026-06-30 08:53:39,593 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:53:43,198 - INFO - db.pool - User login successful
+2026-06-30 08:53:45,846 - INFO - db.pool - Order #8244 created successfully
+2026-06-30 08:53:48,278 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:53:50,105 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:53:53,495 - INFO - order.service - Order #9036 created successfully
+2026-06-30 08:53:53,631 - INFO - cache.manager - Order #7458 created successfully
+2026-06-30 08:53:54,268 - ERROR - payment.gateway - Failed to authenticate user: invalid token
+2026-06-30 08:53:55,966 - WARNING - auth.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:53:57,563 - INFO - auth.service - User login successful
+2026-06-30 08:54:00,767 - WARNING - cache.manager - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:54:00,855 - INFO - db.pool - User login successful
+2026-06-30 08:54:01,253 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:54:03,264 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:54:05,884 - INFO - cache.manager - User login successful
+2026-06-30 08:54:08,029 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:54:09,828 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 120ms
+2026-06-30 08:54:12,806 - INFO - auth.service - User login successful
+2026-06-30 08:54:16,773 - INFO - db.pool - Scheduled job 'cleanup' completed in 320ms
+2026-06-30 08:54:20,604 - INFO - order.service - User login successful
+2026-06-30 08:54:22,826 - INFO - db.pool - Order #7967 created successfully
+2026-06-30 08:54:24,051 - INFO - payment.gateway - User login successful
+2026-06-30 08:54:27,922 - INFO - order.service - User login successful
+2026-06-30 08:54:28,572 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:54:29,085 - INFO - db.pool - Scheduled job 'cleanup' completed in 51ms
+2026-06-30 08:54:29,879 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 258ms
+2026-06-30 08:54:31,624 - INFO - order.service - Scheduled job 'cleanup' completed in 415ms
+2026-06-30 08:54:33,924 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:54:36,353 - INFO - db.pool - Order #2429 created successfully
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:54:39,887 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 08:54:43,709 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 08:54:47,309 - INFO - order.service - Order #5828 created successfully
+2026-06-30 08:54:49,617 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:54:50,231 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:54:53,132 - INFO - auth.service - Scheduled job 'cleanup' completed in 364ms
+2026-06-30 08:54:53,484 - INFO - db.pool - Order #1494 created successfully
+2026-06-30 08:54:54,537 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 08:54:55,334 - INFO - db.pool - Order #9641 created successfully
+2026-06-30 08:54:58,343 - INFO - order.service - User login successful
+2026-06-30 08:55:01,024 - ERROR - cache.manager - Failed to authenticate user: invalid token
+2026-06-30 08:55:02,697 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:55:05,652 - INFO - cache.manager - Order #5453 created successfully
+2026-06-30 08:55:09,597 - WARNING - payment.gateway - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:55:10,543 - INFO - db.pool - User login successful
+2026-06-30 08:55:12,252 - INFO - db.pool - Order #1895 created successfully
+2026-06-30 08:55:13,099 - INFO - cache.manager - User login successful
+2026-06-30 08:55:14,523 - ERROR - order.service - NullPointerException in OrderService.process()
+2026-06-30 08:55:14,840 - INFO - cache.manager - User login successful
+2026-06-30 08:55:18,696 - ERROR - auth.service - NullPointerException in OrderService.process()
+2026-06-30 08:55:21,059 - ERROR - auth.service - Payment gateway returned status 503
+2026-06-30 08:55:21,490 - INFO - db.pool - User login successful
+2026-06-30 08:55:23,588 - WARNING - db.pool - Slow query detected: 1450ms
+2026-06-30 08:55:26,516 - INFO - cache.manager - Scheduled job 'cleanup' completed in 464ms
+2026-06-30 08:55:29,873 - INFO - cache.manager - User login successful
+2026-06-30 08:55:30,076 - INFO - auth.service - Order #8587 created successfully
+2026-06-30 08:55:31,074 - INFO - cache.manager - Order #3638 created successfully
+2026-06-30 08:55:34,108 - INFO - order.service - Scheduled job 'cleanup' completed in 407ms
+2026-06-30 08:55:35,633 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:55:38,183 - INFO - auth.service - Order #9151 created successfully
+2026-06-30 08:55:41,798 - INFO - payment.gateway - User login successful
+2026-06-30 08:55:45,673 - INFO - db.pool - User login successful
+2026-06-30 08:55:46,014 - WARNING - db.pool - Slow query detected: 1450ms
+2026-06-30 08:55:47,112 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:55:49,161 - ERROR - payment.gateway - NullPointerException in OrderService.process()
+2026-06-30 08:55:51,749 - INFO - cache.manager - Order #8222 created successfully
+2026-06-30 08:55:55,698 - INFO - payment.gateway - User login successful
+2026-06-30 08:55:59,334 - INFO - order.service - User login successful
+2026-06-30 08:56:01,681 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 08:56:04,066 - INFO - payment.gateway - User login successful
+2026-06-30 08:56:05,545 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:56:09,352 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:56:10,701 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:56:12,612 - ERROR - payment.gateway - Failed to authenticate user: invalid token
+2026-06-30 08:56:13,536 - INFO - db.pool - User login successful
+2026-06-30 08:56:15,525 - INFO - payment.gateway - Order #1375 created successfully
+2026-06-30 08:56:18,178 - WARNING - auth.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:56:18,562 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:56:19,674 - WARNING - auth.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:56:21,479 - INFO - db.pool - Scheduled job 'cleanup' completed in 106ms
+2026-06-30 08:56:23,501 - INFO - cache.manager - Order #8156 created successfully
+2026-06-30 08:56:23,591 - INFO - cache.manager - Order #2274 created successfully
+2026-06-30 08:56:24,967 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 82ms
+2026-06-30 08:56:27,062 - INFO - cache.manager - User login successful
+2026-06-30 08:56:28,957 - INFO - cache.manager - Order #8361 created successfully
+2026-06-30 08:56:29,902 - INFO - cache.manager - Order #7884 created successfully
+2026-06-30 08:56:32,413 - INFO - order.service - Scheduled job 'cleanup' completed in 492ms
+2026-06-30 08:56:34,825 - INFO - db.pool - Scheduled job 'cleanup' completed in 13ms
+2026-06-30 08:56:36,931 - INFO - payment.gateway - User login successful
+2026-06-30 08:56:38,421 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:56:39,191 - INFO - cache.manager - Scheduled job 'cleanup' completed in 288ms
+2026-06-30 08:56:41,026 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:56:44,786 - INFO - auth.service - User login successful
+2026-06-30 08:56:46,520 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:56:49,870 - ERROR - payment.gateway - NullPointerException in OrderService.process()
+2026-06-30 08:56:53,102 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:56:54,588 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:56:56,172 - INFO - db.pool - Scheduled job 'cleanup' completed in 455ms
+2026-06-30 08:56:59,919 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:57:00,076 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:57:02,583 - INFO - cache.manager - Order #8045 created successfully
+2026-06-30 08:57:03,422 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:57:07,319 - INFO - db.pool - Order #7604 created successfully
+2026-06-30 08:57:09,160 - INFO - cache.manager - Order #9261 created successfully
+2026-06-30 08:57:12,663 - INFO - db.pool - Scheduled job 'cleanup' completed in 490ms
+2026-06-30 08:57:13,095 - ERROR - cache.manager - Database connection timeout after 30000ms
+2026-06-30 08:57:15,676 - INFO - order.service - User login successful
+2026-06-30 08:57:18,324 - INFO - order.service - Scheduled job 'cleanup' completed in 127ms
+2026-06-30 08:57:20,567 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:57:24,446 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:57:24,950 - INFO - db.pool - User login successful
+2026-06-30 08:57:25,739 - WARNING - db.pool - Slow query detected: 1450ms
+2026-06-30 08:57:26,640 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:57:29,252 - ERROR - payment.gateway - Payment gateway returned status 503
+2026-06-30 08:57:31,897 - INFO - auth.service - Order #3945 created successfully
+2026-06-30 08:57:34,648 - INFO - db.pool - User login successful
+2026-06-30 08:57:37,212 - INFO - db.pool - User login successful
+2026-06-30 08:57:38,051 - INFO - order.service - User login successful
+2026-06-30 08:57:39,595 - WARNING - auth.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:57:40,545 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 08:57:41,411 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 244ms
+2026-06-30 08:57:45,337 - INFO - order.service - Order #5097 created successfully
+2026-06-30 08:57:49,021 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:57:52,323 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:57:55,433 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 315ms
+2026-06-30 08:57:57,806 - INFO - auth.service - User login successful
+2026-06-30 08:57:58,892 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 185ms
+2026-06-30 08:57:59,678 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:58:02,418 - INFO - auth.service - Order #6151 created successfully
+2026-06-30 08:58:02,512 - INFO - db.pool - Order #8624 created successfully
+2026-06-30 08:58:04,862 - ERROR - cache.manager - NullPointerException in OrderService.process()
+2026-06-30 08:58:05,802 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 08:58:09,159 - INFO - payment.gateway - User login successful
+2026-06-30 08:58:10,520 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 08:58:11,694 - INFO - cache.manager - User login successful
+2026-06-30 08:58:13,312 - INFO - cache.manager - User login successful
+2026-06-30 08:58:17,096 - INFO - cache.manager - Order #7599 created successfully
+2026-06-30 08:58:17,306 - INFO - auth.service - User login successful
+2026-06-30 08:58:19,056 - INFO - db.pool - Scheduled job 'cleanup' completed in 390ms
+2026-06-30 08:58:21,385 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:58:23,296 - INFO - cache.manager - User login successful
+2026-06-30 08:58:24,263 - ERROR - order.service - Database connection timeout after 30000ms
+2026-06-30 08:58:25,635 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:58:29,380 - INFO - auth.service - User login successful
+2026-06-30 08:58:33,309 - INFO - cache.manager - Scheduled job 'cleanup' completed in 357ms
+2026-06-30 08:58:34,913 - INFO - payment.gateway - Order #3257 created successfully
+2026-06-30 08:58:36,270 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:58:37,305 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 08:58:38,435 - INFO - order.service - User login successful
+2026-06-30 08:58:41,496 - INFO - auth.service - User login successful
+2026-06-30 08:58:44,292 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:58:47,676 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 367ms
+2026-06-30 08:58:51,198 - INFO - db.pool - Order #4584 created successfully
+2026-06-30 08:58:53,101 - INFO - auth.service - Order #7556 created successfully
+2026-06-30 08:58:53,823 - INFO - auth.service - User login successful
+2026-06-30 08:58:54,858 - ERROR - order.service - Payment gateway returned status 503
+2026-06-30 08:58:56,858 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:58:57,252 - INFO - cache.manager - Order #3467 created successfully
+2026-06-30 08:58:58,668 - ERROR - db.pool - NullPointerException in OrderService.process()
+2026-06-30 08:59:01,374 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:59:03,857 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:59:06,554 - INFO - auth.service - User login successful
+2026-06-30 08:59:08,960 - INFO - db.pool - User login successful
+2026-06-30 08:59:11,550 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 08:59:14,975 - INFO - order.service - Scheduled job 'cleanup' completed in 110ms
+2026-06-30 08:59:16,448 - INFO - order.service - Scheduled job 'cleanup' completed in 53ms
+2026-06-30 08:59:19,367 - INFO - db.pool - Scheduled job 'cleanup' completed in 92ms
+2026-06-30 08:59:20,099 - WARNING - order.service - Slow query detected: 1450ms
+2026-06-30 08:59:22,877 - INFO - db.pool - Scheduled job 'cleanup' completed in 95ms
+2026-06-30 08:59:23,626 - INFO - cache.manager - User login successful
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:59:27,252 - INFO - auth.service - User login successful
+2026-06-30 08:59:28,492 - INFO - auth.service - Order #3401 created successfully
+2026-06-30 08:59:31,834 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:59:32,938 - INFO - auth.service - Scheduled job 'cleanup' completed in 239ms
+2026-06-30 08:59:34,221 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 08:59:34,355 - WARNING - order.service - Slow query detected: 1450ms
+2026-06-30 08:59:34,985 - INFO - payment.gateway - User login successful
+2026-06-30 08:59:38,083 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 08:59:41,725 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:59:43,203 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 08:59:43,421 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 226ms
+2026-06-30 08:59:46,717 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 9ms
+2026-06-30 08:59:47,369 - INFO - db.pool - Order #9571 created successfully
+2026-06-30 08:59:50,140 - WARNING - db.pool - Slow query detected: 1450ms
+2026-06-30 08:59:51,397 - ERROR - order.service - Database connection timeout after 30000ms
+2026-06-30 08:59:53,876 - WARNING - db.pool - Slow query detected: 1450ms
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 08:59:55,368 - INFO - order.service - User login successful
+2026-06-30 08:59:56,578 - INFO - db.pool - Order #2409 created successfully
+2026-06-30 08:59:59,630 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:00:01,618 - INFO - payment.gateway - Order #7328 created successfully
+2026-06-30 09:00:02,069 - INFO - cache.manager - Scheduled job 'cleanup' completed in 93ms
+2026-06-30 09:00:05,706 - INFO - order.service - Order #4268 created successfully
+2026-06-30 09:00:06,573 - INFO - payment.gateway - User login successful
+2026-06-30 09:00:08,162 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:09,495 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 186ms
+2026-06-30 09:00:13,483 - INFO - payment.gateway - User login successful
+2026-06-30 09:00:14,108 - INFO - cache.manager - Scheduled job 'cleanup' completed in 302ms
+2026-06-30 09:00:16,701 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 391ms
+2026-06-30 09:00:19,495 - ERROR - payment.gateway - Unable to write to disk: no space left on device
+2026-06-30 09:00:19,891 - ERROR - db.pool - Database connection timeout after 30000ms
+2026-06-30 09:00:23,307 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:25,751 - INFO - order.service - User login successful
+2026-06-30 09:00:27,829 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 09:00:30,824 - INFO - order.service - User login successful
+2026-06-30 09:00:30,874 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:00:31,760 - WARNING - cache.manager - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:00:32,037 - INFO - order.service - Scheduled job 'cleanup' completed in 252ms
+2026-06-30 09:00:35,534 - INFO - cache.manager - Scheduled job 'cleanup' completed in 444ms
+2026-06-30 09:00:36,183 - INFO - order.service - Order #3321 created successfully
+2026-06-30 09:00:39,270 - INFO - db.pool - Order #8801 created successfully
+2026-06-30 09:00:39,729 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:42,636 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:43,846 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:46,560 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:48,526 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:52,081 - INFO - cache.manager - Order #6715 created successfully
+2026-06-30 09:00:52,388 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 09:00:54,744 - INFO - db.pool - Order #5560 created successfully
+2026-06-30 09:00:55,073 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:55,861 - INFO - db.pool - Scheduled job 'cleanup' completed in 362ms
+2026-06-30 09:00:58,289 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:00:58,990 - INFO - payment.gateway - User login successful
+2026-06-30 09:00:59,988 - INFO - order.service - Order #2727 created successfully
+2026-06-30 09:01:01,611 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 09:01:01,814 - INFO - db.pool - User login successful
+2026-06-30 09:01:05,307 - ERROR - db.pool - Failed to authenticate user: invalid token
+2026-06-30 09:01:07,198 - INFO - payment.gateway - Order #4206 created successfully
+2026-06-30 09:01:08,419 - INFO - cache.manager - Order #8111 created successfully
+2026-06-30 09:01:09,256 - WARNING - auth.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:01:12,623 - WARNING - db.pool - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:01:15,000 - INFO - cache.manager - User login successful
+2026-06-30 09:01:18,459 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:01:20,797 - INFO - payment.gateway - User login successful
+2026-06-30 09:01:23,178 - ERROR - db.pool - Unable to write to disk: no space left on device
+2026-06-30 09:01:25,270 - INFO - db.pool - Scheduled job 'cleanup' completed in 119ms
+2026-06-30 09:01:26,349 - INFO - order.service - Scheduled job 'cleanup' completed in 451ms
+2026-06-30 09:01:26,705 - INFO - cache.manager - Order #9482 created successfully
+2026-06-30 09:01:28,390 - INFO - db.pool - User login successful
+2026-06-30 09:01:28,572 - INFO - auth.service - Scheduled job 'cleanup' completed in 176ms
+2026-06-30 09:01:30,862 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 125ms
+2026-06-30 09:01:34,794 - INFO - payment.gateway - User login successful
+2026-06-30 09:01:37,352 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:01:39,436 - INFO - db.pool - Scheduled job 'cleanup' completed in 249ms
+2026-06-30 09:01:43,075 - INFO - order.service - User login successful
+2026-06-30 09:01:46,648 - INFO - payment.gateway - User login successful
+2026-06-30 09:01:49,546 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 09:01:51,389 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 09:01:53,227 - INFO - cache.manager - Order #4801 created successfully
+2026-06-30 09:01:54,968 - INFO - order.service - User login successful
+2026-06-30 09:01:55,331 - ERROR - order.service - Payment gateway returned status 503
+2026-06-30 09:01:56,667 - INFO - cache.manager - Order #5790 created successfully
+2026-06-30 09:01:59,410 - WARNING - auth.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:02:01,686 - INFO - db.pool - Scheduled job 'cleanup' completed in 232ms
+2026-06-30 09:02:04,931 - INFO - db.pool - Order #9631 created successfully
+2026-06-30 09:02:07,198 - INFO - payment.gateway - User login successful
+2026-06-30 09:02:09,795 - INFO - order.service - User login successful
+2026-06-30 09:02:11,978 - INFO - order.service - Order #3011 created successfully
+2026-06-30 09:02:12,990 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:02:14,147 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:02:17,697 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:02:17,928 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:02:20,683 - INFO - cache.manager - Scheduled job 'cleanup' completed in 470ms
+2026-06-30 09:02:22,110 - INFO - auth.service - Scheduled job 'cleanup' completed in 392ms
+2026-06-30 09:02:25,556 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:02:29,507 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 242ms
+2026-06-30 09:02:31,884 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 496ms
+2026-06-30 09:02:35,721 - INFO - db.pool - User login successful
+2026-06-30 09:02:36,794 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 297ms
+2026-06-30 09:02:37,967 - INFO - db.pool - Scheduled job 'cleanup' completed in 68ms
+2026-06-30 09:02:39,331 - INFO - auth.service - Order #8271 created successfully
+2026-06-30 09:02:41,291 - ERROR - payment.gateway - NullPointerException in OrderService.process()
+2026-06-30 09:02:43,620 - INFO - cache.manager - User login successful
+2026-06-30 09:02:47,574 - ERROR - db.pool - Failed to authenticate user: invalid token
+2026-06-30 09:02:48,755 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:02:51,336 - INFO - auth.service - Order #2875 created successfully
+2026-06-30 09:02:53,461 - INFO - order.service - Scheduled job 'cleanup' completed in 288ms
+2026-06-30 09:02:56,437 - INFO - db.pool - Scheduled job 'cleanup' completed in 352ms
+2026-06-30 09:02:56,670 - INFO - cache.manager - Scheduled job 'cleanup' completed in 44ms
+2026-06-30 09:02:58,813 - ERROR - db.pool - Failed to authenticate user: invalid token
+2026-06-30 09:03:02,259 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:03:02,895 - ERROR - db.pool - Unable to write to disk: no space left on device
+2026-06-30 09:03:04,616 - INFO - db.pool - Scheduled job 'cleanup' completed in 487ms
+2026-06-30 09:03:05,322 - INFO - cache.manager - Scheduled job 'cleanup' completed in 471ms
+2026-06-30 09:03:07,866 - INFO - cache.manager - Scheduled job 'cleanup' completed in 371ms
+2026-06-30 09:03:10,835 - INFO - cache.manager - Order #7206 created successfully
+2026-06-30 09:03:13,859 - WARNING - auth.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:03:14,828 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:03:17,039 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:03:17,887 - INFO - order.service - Scheduled job 'cleanup' completed in 173ms
+2026-06-30 09:03:19,419 - INFO - order.service - Scheduled job 'cleanup' completed in 359ms
+2026-06-30 09:03:23,391 - INFO - cache.manager - Scheduled job 'cleanup' completed in 185ms
+2026-06-30 09:03:27,187 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:03:30,627 - INFO - payment.gateway - Order #9808 created successfully
+2026-06-30 09:03:33,404 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 09:03:33,937 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 09:03:36,346 - INFO - payment.gateway - Order #3947 created successfully
+2026-06-30 09:03:36,890 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:03:37,038 - INFO - cache.manager - User login successful
+2026-06-30 09:03:40,791 - INFO - cache.manager - Order #7591 created successfully
+2026-06-30 09:03:42,042 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 09:03:42,533 - INFO - db.pool - User login successful
+2026-06-30 09:03:46,313 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:03:49,367 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:03:51,848 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:03:54,857 - INFO - payment.gateway - User login successful
+2026-06-30 09:03:57,217 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:03:57,997 - INFO - cache.manager - User login successful
+2026-06-30 09:04:01,649 - INFO - order.service - User login successful
+2026-06-30 09:04:02,820 - INFO - db.pool - Order #3774 created successfully
+2026-06-30 09:04:05,956 - WARNING - db.pool - Deprecated API endpoint called: /v1/legacy
+2026-06-30 09:04:06,853 - INFO - auth.service - Order #1448 created successfully
+2026-06-30 09:04:09,114 - INFO - auth.service - Order #1109 created successfully
+2026-06-30 09:04:10,318 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:04:11,576 - INFO - payment.gateway - User login successful
+2026-06-30 09:04:11,981 - INFO - db.pool - Scheduled job 'cleanup' completed in 500ms
+2026-06-30 09:04:15,079 - INFO - cache.manager - User login successful
+2026-06-30 09:04:16,986 - INFO - auth.service - User login successful
+2026-06-30 09:04:20,854 - INFO - cache.manager - Scheduled job 'cleanup' completed in 435ms
+2026-06-30 09:04:24,498 - INFO - cache.manager - User login successful
+2026-06-30 09:04:28,411 - INFO - order.service - Order #5346 created successfully
+2026-06-30 09:04:29,227 - INFO - auth.service - Scheduled job 'cleanup' completed in 106ms
+2026-06-30 09:04:32,787 - INFO - auth.service - Order #1052 created successfully
+2026-06-30 09:04:35,340 - INFO - db.pool - Order #1635 created successfully
+2026-06-30 09:04:37,974 - INFO - order.service - Scheduled job 'cleanup' completed in 276ms
+2026-06-30 09:04:41,467 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 255ms
+2026-06-30 09:04:43,742 - INFO - db.pool - User login successful
+2026-06-30 09:04:45,623 - INFO - payment.gateway - Cache warmed for region 'us-east-1'
+2026-06-30 09:04:48,378 - WARNING - order.service - Slow query detected: 1450ms
+2026-06-30 09:04:50,409 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:04:51,556 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:04:52,906 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:04:54,055 - INFO - auth.service - Order #6567 created successfully
+2026-06-30 09:04:55,783 - INFO - auth.service - Order #9782 created successfully
+2026-06-30 09:04:58,345 - INFO - auth.service - Order #9843 created successfully
+2026-06-30 09:04:58,764 - INFO - cache.manager - Scheduled job 'cleanup' completed in 397ms
+2026-06-30 09:04:59,015 - INFO - order.service - Scheduled job 'cleanup' completed in 106ms
+2026-06-30 09:05:00,685 - INFO - order.service - Order #5754 created successfully
+2026-06-30 09:05:02,092 - INFO - auth.service - Order #1223 created successfully
+2026-06-30 09:05:04,298 - WARNING - payment.gateway - Slow query detected: 1450ms
+2026-06-30 09:05:05,507 - INFO - db.pool - Order #5051 created successfully
+2026-06-30 09:05:08,887 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:05:09,250 - ERROR - auth.service - Payment gateway returned status 503
+2026-06-30 09:05:12,700 - INFO - cache.manager - Order #2565 created successfully
+2026-06-30 09:05:13,545 - INFO - cache.manager - Scheduled job 'cleanup' completed in 222ms
+2026-06-30 09:05:14,832 - INFO - cache.manager - Order #2633 created successfully
+2026-06-30 09:05:16,074 - INFO - db.pool - Order #7657 created successfully
+2026-06-30 09:05:19,841 - INFO - payment.gateway - Order #7265 created successfully
+2026-06-30 09:05:23,788 - INFO - cache.manager - User login successful
+2026-06-30 09:05:25,465 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 09:05:26,787 - INFO - order.service - User login successful
+2026-06-30 09:05:30,695 - INFO - payment.gateway - Order #2374 created successfully
+2026-06-30 09:05:32,684 - INFO - payment.gateway - Order #1965 created successfully
+2026-06-30 09:05:34,009 - INFO - cache.manager - Order #1598 created successfully
+2026-06-30 09:05:37,628 - ERROR - cache.manager - Failed to authenticate user: invalid token
+2026-06-30 09:05:39,912 - INFO - payment.gateway - Order #6272 created successfully
+2026-06-30 09:05:43,479 - INFO - auth.service - User login successful
+2026-06-30 09:05:46,629 - ERROR - auth.service - Unable to write to disk: no space left on device
+2026-06-30 09:05:48,471 - INFO - payment.gateway - User login successful
+2026-06-30 09:05:51,085 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 09:05:51,172 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:05:53,741 - INFO - cache.manager - Order #3318 created successfully
+2026-06-30 09:05:57,079 - INFO - db.pool - Scheduled job 'cleanup' completed in 314ms
+2026-06-30 09:05:57,991 - INFO - payment.gateway - Order #3690 created successfully
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 09:05:59,746 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 09:05:59,818 - INFO - auth.service - Order #4264 created successfully
+2026-06-30 09:06:01,223 - WARNING - cache.manager - Slow query detected: 1450ms
+2026-06-30 09:06:02,708 - INFO - auth.service - Order #6651 created successfully
+2026-06-30 09:06:03,882 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 09:06:07,758 - INFO - order.service - Order #2269 created successfully
+2026-06-30 09:06:08,694 - INFO - cache.manager - Scheduled job 'cleanup' completed in 69ms
+2026-06-30 09:06:11,881 - INFO - order.service - Scheduled job 'cleanup' completed in 112ms
+!!! CORRUPTED LOG LINE - IGNORE !!!
+2026-06-30 09:06:12,880 - INFO - order.service - User login successful
+2026-06-30 09:06:12,931 - INFO - payment.gateway - User login successful
+2026-06-30 09:06:14,913 - INFO - payment.gateway - User login successful
+2026-06-30 09:06:16,542 - INFO - cache.manager - Scheduled job 'cleanup' completed in 434ms
+2026-06-30 09:06:16,912 - INFO - db.pool - Order #3721 created successfully
+2026-06-30 09:06:20,402 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:06:22,737 - INFO - db.pool - Scheduled job 'cleanup' completed in 17ms
+2026-06-30 09:06:25,943 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 09:06:29,763 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:06:31,291 - INFO - auth.service - User login successful
+2026-06-30 09:06:35,092 - INFO - db.pool - User login successful
+2026-06-30 09:06:36,773 - ERROR - db.pool - NullPointerException in OrderService.process()
+2026-06-30 09:06:39,166 - INFO - order.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:06:42,799 - INFO - auth.service - User login successful
+2026-06-30 09:06:45,770 - WARNING - order.service - Deprecated API endpoint called: /v1/legacy
+2026-06-30 09:06:49,236 - INFO - auth.service - User login successful
+2026-06-30 09:06:52,799 - INFO - db.pool - Order #1273 created successfully
+2026-06-30 09:06:53,542 - INFO - payment.gateway - Scheduled job 'cleanup' completed in 12ms
+2026-06-30 09:06:56,326 - INFO - cache.manager - User login successful
+2026-06-30 09:06:57,468 - WARNING - auth.service - Slow query detected: 1450ms
+2026-06-30 09:06:58,331 - INFO - auth.service - Cache warmed for region 'us-east-1'
+2026-06-30 09:07:00,677 - INFO - auth.service - Scheduled job 'cleanup' completed in 295ms
+2026-06-30 09:07:02,623 - WARNING - order.service - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:07:03,433 - INFO - auth.service - User login successful
+2026-06-30 09:07:05,017 - INFO - order.service - Order #6042 created successfully
+2026-06-30 09:07:08,090 - WARNING - payment.gateway - Cache miss ratio exceeds threshold (85%)
+2026-06-30 09:07:08,869 - INFO - order.service - Scheduled job 'cleanup' completed in 120ms
+2026-06-30 09:07:09,735 - WARNING - db.pool - Retry attempt 2/3 for external service call
+2026-06-30 09:07:10,868 - WARNING - cache.manager - Retry attempt 2/3 for external service call
+2026-06-30 09:07:14,081 - INFO - cache.manager - Cache warmed for region 'us-east-1'
+2026-06-30 09:07:16,334 - INFO - db.pool - Cache warmed for region 'us-east-1'
+2026-06-30 09:07:19,249 - INFO - order.service - Scheduled job 'cleanup' completed in 267ms
+2026-06-30 09:07:21,214 - INFO - order.service - User login successful

@@ -1,0 +1,36 @@
+test_analyze_merges_multi_file_stats (test_analyzer.TestLogAnalyzer.test_analyze_merges_multi_file_stats) ... ok
+test_analyze_with_multiprocessing (test_analyzer.TestLogAnalyzer.test_analyze_with_multiprocessing) ... ok
+test_discover_files_finds_expected_extensions (test_analyzer.TestLogAnalyzer.test_discover_files_finds_expected_extensions) ... ok
+test_discover_raises_for_missing_dir (test_analyzer.TestLogAnalyzer.test_discover_raises_for_missing_dir) ... ok
+test_empty_directory_returns_zeroed_result (test_analyzer.TestLogAnalyzer.test_empty_directory_returns_zeroed_result) ... No log files found in /tmp/tmp6dhqopgq/empty with extensions ('.log', '.txt', '.json', '.jsonl')
+ok
+test_counts_lines_and_levels (test_analyzer.TestProcessFile.test_counts_lines_and_levels) ... ok
+test_error_message_counts (test_analyzer.TestProcessFile.test_error_message_counts) ... ok
+test_execution_time_aggregation (test_analyzer.TestProcessFile.test_execution_time_aggregation) ... ok
+test_missing_file_sets_error_not_raise (test_analyzer.TestProcessFile.test_missing_file_sets_error_not_raise) ... ok
+test_requests_per_minute_bucketing (test_analyzer.TestProcessFile.test_requests_per_minute_bucketing) ... ok
+test_export_creates_parent_dirs (test_exporter.TestCSVExporter.test_export_creates_parent_dirs) ... ok
+test_export_creates_readable_csv (test_exporter.TestCSVExporter.test_export_creates_readable_csv) ... ok
+test_render_contains_key_sections (test_exporter.TestConsoleDashboard.test_render_contains_key_sections) ... ok
+test_render_handles_empty_result (test_exporter.TestConsoleDashboard.test_render_handles_empty_result) ... ok
+test_export_creates_valid_json (test_exporter.TestJSONExporter.test_export_creates_valid_json) ... ok
+test_4xx_status_is_warning_level (test_parsers.TestAccessLogParser.test_4xx_status_is_warning_level) ... ok
+test_5xx_status_is_error_level (test_parsers.TestAccessLogParser.test_5xx_status_is_error_level) ... ok
+test_parses_valid_access_line (test_parsers.TestAccessLogParser.test_parses_valid_access_line) ... ok
+test_rejects_non_matching_line (test_parsers.TestAccessLogParser.test_rejects_non_matching_line) ... ok
+test_dispatches_to_correct_format (test_parsers.TestCompositeLogParser.test_dispatches_to_correct_format) ... ok
+test_returns_none_for_empty_line (test_parsers.TestCompositeLogParser.test_returns_none_for_empty_line) ... ok
+test_returns_none_for_garbage (test_parsers.TestCompositeLogParser.test_returns_none_for_garbage) ... ok
+test_is_request_when_path_present (test_parsers.TestJsonLogParser.test_is_request_when_path_present) ... ok
+test_parses_valid_json_line (test_parsers.TestJsonLogParser.test_parses_valid_json_line) ... ok
+test_rejects_invalid_json (test_parsers.TestJsonLogParser.test_rejects_invalid_json) ... ok
+test_rejects_non_json_line (test_parsers.TestJsonLogParser.test_rejects_non_json_line) ... ok
+test_extracts_execution_time_in_ms (test_parsers.TestStandardAppLogParser.test_extracts_execution_time_in_ms) ... ok
+test_normalizes_warn_alias (test_parsers.TestStandardAppLogParser.test_normalizes_warn_alias) ... ok
+test_parses_valid_line (test_parsers.TestStandardAppLogParser.test_parses_valid_line) ... ok
+test_rejects_non_matching_line (test_parsers.TestStandardAppLogParser.test_rejects_non_matching_line) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.028s
+
+OK
