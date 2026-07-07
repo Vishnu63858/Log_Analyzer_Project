@@ -2,7 +2,7 @@ section,key,value
 summary,total_lines,7326
 summary,parsed_lines,7300
 summary,unparsed_lines,26
-summary,processing_seconds,0.3279
+summary,processing_seconds,0.3247
 summary,files_processed,4
 level_count,ERROR,1072
 level_count,INFO,5106

@@ -62,10 +62,23 @@
 
   /* stat strip */
   .stats{
-    display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:28px;
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:14px;
+    margin-bottom:28px;
+    grid-auto-rows:1fr;
+    align-items:stretch;
   }
   .stat-card{
-    background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:16px 18px;
+    background:var(--panel);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:16px 18px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    min-height:120px;
+    height:100%;
   }
   .stat-label{font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--text-dim); margin-bottom:8px;}
   .stat-value{font-family:var(--mono); font-size:26px; font-weight:600; color:var(--text);}
@@ -158,6 +171,10 @@
       <div class="stat-label">Error Rate</div>
       <div class="stat-value" id="errorRate">—</div>
     </div>
+    <div class="stat-card">
+      <div class="stat-label">Mean Proc. Time</div>
+      <div class="stat-value" id="meanProcTime">—</div>
+    </div>
   </div>
 
   <div class="grid">
@@ -230,6 +247,8 @@ document.getElementById('parsedLines').textContent = fmt(DATA.summary.parsed_lin
 document.getElementById('unparsedLines').textContent = fmt(DATA.summary.unparsed_lines);
 const errorRate = ((DATA.level_counts.ERROR || 0) / DATA.summary.parsed_lines * 100).toFixed(1);
 document.getElementById('errorRate').textContent = errorRate + '%';
+const meanProc = DATA.execution_time_stats.mean_ms ?? 0;
+document.getElementById('meanProcTime').textContent = `${meanProc.toFixed(1)} ms`;
 
 // level bars
 const levelOrder = ['ERROR','WARNING','INFO'];

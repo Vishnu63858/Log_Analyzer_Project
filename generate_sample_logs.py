@@ -103,13 +103,14 @@ def main() -> None:
     OUT_DIR.mkdir(exist_ok=True)
     base = datetime(2026, 6, 30, 8, 0, 0)
 
-    gen_standard_app_log(OUT_DIR / "application.log", base, 2000)
-    gen_access_log(OUT_DIR / "access.log", base, 3000)
-    gen_json_log(OUT_DIR / "service_events.jsonl", base, 1500)
-    # a second app-log file, from a different service, to show multi-file merging
-    gen_standard_app_log(OUT_DIR / "worker.log", base + timedelta(hours=1), 800)
+    gen_standard_app_log(OUT_DIR / "application.log", base, 2600)
+    gen_access_log(OUT_DIR / "access.log", base, 4200)
+    gen_json_log(OUT_DIR / "service_events.jsonl", base, 1800)
+    gen_standard_app_log(OUT_DIR / "worker.log", base + timedelta(hours=1), 1200)
+    gen_standard_app_log(OUT_DIR / "auth.log", base + timedelta(hours=2), 1400)
+    gen_standard_app_log(OUT_DIR / "cache.log", base + timedelta(hours=3), 1000)
 
-    total = sum(1 for f in OUT_DIR.glob("*") for _ in open(f))
+    total = sum(1 for f in OUT_DIR.glob("*") for _ in open(f, encoding="utf-8"))
     print(f"Generated {total} total lines across {len(list(OUT_DIR.glob('*')))} files in {OUT_DIR}/")
 
 
